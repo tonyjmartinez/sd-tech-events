@@ -1,50 +1,24 @@
 {
- "updated": "2026-12-13T21:54:57.631165Z",
+ "updated": "2026-12-14T14:29:01.161521Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
-  "luma": 18
+  "luma": 16
  },
  "events": [
   {
-   "id": "luma:evt-HjMDBr6RyKx5p5K",
-   "source": "luma",
-   "title": "Learn to Solder Workshop",
-   "start": "2026-12-13T21:00:00.000Z",
-   "end": "2026-12-13T23:00:00.000Z",
-   "url": "https://luma.com/ri70qdw7",
-   "organizer": "Reuse & Repair Collective",
-   "venue": "The Reuse & Repair Collective, 611 Beech St, San Diego, CA 92101, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/oa/ae30e08e-214f-49ea-b5ca-82e0cfe1d387.jpg",
-   "free": false
-  },
-  {
-   "id": "luma:evt-b9bPSM1v4HKhG8k",
-   "source": "luma",
-   "title": "Clay in San Diego: Holiday Hack Night",
-   "start": "2026-12-13T23:00:00.000Z",
-   "end": "2026-12-14T02:00:00.000Z",
-   "url": "https://luma.com/9wg1ohhk",
-   "organizer": "Clay Clubs",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/w7/64e4ff77-3d7b-416f-8f32-f48282d0fab2.png",
-   "description": "Scale personalized outreach with better data enrichment; help your RevOps & growth teams implement any outreach idea. \n\nBecome a Clay Club host! https://clayhq.typeform.com/to/knD5DWMZ",
-   "free": true
-  },
-  {
-   "id": "meetup:317414391",
+   "id": "meetup:317568044",
    "source": "meetup",
-   "title": "Zoom Workshop: Create an Amazing Life- Quantum Leaps Into a New State of Being",
-   "start": "2026-12-14T03:00:00.000Z",
-   "end": "2026-12-14T04:15:00.000Z",
-   "url": "https://www.meetup.com/heart-light-magic-walking-and-meditation-in-nature-group/events/317414391/",
-   "organizer": "Heart Light Magic: Walking and Meditation in Nature Group",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/d/1/1/8/highres_518753528.jpeg",
-   "description": "This month's theme: Making Quantum Leaps into a New State of Being\n\nIn this workshop, you'll be able to explore a variety of elements that can help to allow for an amazing life, getting in touch with your inner Light, and from there, allowing inspired actions to guide you in creating the life of your dreams.\n\nEach workshop will begin with a power point, reviewing a variety of elements that will help to create an amazing life based on the theme for the month. Afterwards, there will be a guided meditation, followed by some time for the group to share any new insights or inspiration that may have…",
+   "title": "Little Italy San Diego Tech Coffee",
+   "start": "2026-12-14T17:00:00.000Z",
+   "end": "2026-12-14T19:00:00.000Z",
+   "url": "https://www.meetup.com/sandiego-tech-coffee/events/317568044/",
+   "organizer": "San Diego Tech Coffee",
+   "venue": "Bird Rock Coffee Roasters (Waterfront), 1420 Kettner Blvd",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://secure.meetupstatic.com/photos/event/4/4/a/highres_523201098.jpeg",
+   "description": "Join us at Bird Rock Coffee Roasters (Waterfront), just blocks from the waterfront, and walking distance to Downtown & Little Italy.\n\nThere's lots of available street parking.\n\nCome by for some networking, sharing, brainstorming, and mentoring. And we love it when people want to share what they are working on!\n\nThere is no agenda, which means you can't be late - come when you can, leave when you need to. Very informal.\n\nNew to the San Diego startup community? Or just want to be better connected? Check out the SD Tech Scene calendar - https://sdtechscene.org",
    "free": true
   },
   {
@@ -60,21 +34,6 @@
    "online": false,
    "image": "https://images.lumacdn.com/event-covers/w5/8fb0dd55-c0a7-4f3f-97fc-6d7752d50fdc",
    "description": "Weekly gathering to hangout and chat with other local entrepreneurs and those working in the local tech community",
-   "free": true
-  },
-  {
-   "id": "meetup:317568044",
-   "source": "meetup",
-   "title": "Little Italy San Diego Tech Coffee",
-   "start": "2026-12-14T17:00:00.000Z",
-   "end": "2026-12-14T19:00:00.000Z",
-   "url": "https://www.meetup.com/sandiego-tech-coffee/events/317568044/",
-   "organizer": "San Diego Tech Coffee",
-   "venue": "Bird Rock Coffee Roasters (Waterfront), 1420 Kettner Blvd",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/4/4/a/highres_523201098.jpeg",
-   "description": "Join us at Bird Rock Coffee Roasters (Waterfront), just blocks from the waterfront, and walking distance to Downtown & Little Italy.\n\nThere's lots of available street parking.\n\nCome by for some networking, sharing, brainstorming, and mentoring. And we love it when people want to share what they are working on!\n\nThere is no agenda, which means you can't be late - come when you can, leave when you need to. Very informal.\n\nNew to the San Diego startup community? Or just want to be better connected? Check out the SD Tech Scene calendar - https://sdtechscene.org",
    "free": true
   },
   {
@@ -122,20 +81,6 @@
    "free": true
   },
   {
-   "id": "luma:evt-77vNM6oXdmUZYAv",
-   "source": "luma",
-   "title": "Where IT Meets Business | Leaders Happy Hour + Dinner | San Diego | 14th and 15th December, 2026",
-   "start": "2026-12-15T02:00:00.000Z",
-   "end": "2026-12-15T04:00:00.000Z",
-   "url": "https://luma.com/1fu2nh5s",
-   "organizer": "Varunprasath Yuvaraj",
-   "venue": "Javier's, 4301 La Jolla Village Dr Ste 1000, San Diego, CA 92122, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/k5/90b0315a-e1f6-438d-8b6f-2bfcd9b4afd7.png",
-   "free": true
-  },
-  {
    "id": "meetup:315445823",
    "source": "meetup",
    "title": "Autonomous Vehicle (RC) - Beginners and Builders (with Beer)",
@@ -148,6 +93,20 @@
    "online": false,
    "image": "https://secure.meetupstatic.com/photos/event/6/c/5/7/highres_512547735.jpeg",
    "description": "On the 2nd Monday of the month we have our monthly Autonomous Vehicles Builders and Beginners event at a local brewery. It is presented by members of the San Diego Robotics group.\n\nThe project is DIY and for open source autonomous cars of any size, from tiny 1:28th scale to full-size. Primarily we build cars which use AI/CNN based on the Donkey framework( http://docs.donkeycar.com ).\n\nIf you want to start a DonkeyCar Project (Donkey Car), please bring your kits, and we will have experts who can help you out. If you want to just come out and hang out with the club members, pick up a BOM…",
+   "free": true
+  },
+  {
+   "id": "luma:evt-77vNM6oXdmUZYAv",
+   "source": "luma",
+   "title": "Where IT Meets Business | Leaders Happy Hour + Dinner | San Diego | 14th and 15th December, 2026",
+   "start": "2026-12-15T02:00:00.000Z",
+   "end": "2026-12-15T04:00:00.000Z",
+   "url": "https://luma.com/1fu2nh5s",
+   "organizer": "Varunprasath Yuvaraj",
+   "venue": "Javier's, 4301 La Jolla Village Dr Ste 1000, San Diego, CA 92122, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/k5/90b0315a-e1f6-438d-8b6f-2bfcd9b4afd7.png",
    "free": true
   },
   {
@@ -190,32 +149,6 @@
    "free": true
   },
   {
-   "id": "eventbrite:2004063558050",
-   "source": "eventbrite",
-   "title": "Women in AI, Tech & Digital Innovation Networking San Diego",
-   "start": "2026-12-15T03:00:00.000Z",
-   "end": "2026-12-15T05:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-san-diego-tickets-2004063558050",
-   "venue": "830 25th St, Counterpoint, 830 25th Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198789143%2F2108009601763%2F1%2Foriginal.20261127-152147?auto=format%2Ccompress&q=75&sharp=10&s=30f72af1a4052d7357ec39ad0e0a61d4",
-   "description": "Connect with inspiring women in artificial intelligence, technology, startups and digital innovation!"
-  },
-  {
-   "id": "eventbrite:2003233282674",
-   "source": "eventbrite",
-   "title": "San Diego Women in Business & Tech Networking Event",
-   "start": "2026-12-15T03:00:00.000Z",
-   "end": "2026-12-15T05:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-women-in-business-tech-networking-event-tickets-2003233282674",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195510569%2F2977316171831%2F1%2Foriginal.20261010-144400?auto=format%2Ccompress&q=75&sharp=10&s=00d77becbcc7cef074f4a5ae27a1c99f",
-   "description": "Connect, Collaborate & Grow with Inspiring Women in Business, Tech & Entrepreneurship!"
-  },
-  {
    "id": "meetup:317312146",
    "source": "meetup",
    "title": "Women in Tech: Founders & Professionals Networking Night",
@@ -231,6 +164,19 @@
    "free": true
   },
   {
+   "id": "eventbrite:2003233282674",
+   "source": "eventbrite",
+   "title": "San Diego Women in Business & Tech Networking Event",
+   "start": "2026-12-15T03:00:00.000Z",
+   "end": "2026-12-15T05:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-women-in-business-tech-networking-event-tickets-2003233282674",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195510569%2F2977316171831%2F1%2Foriginal.20261010-144400?auto=format%2Ccompress&q=75&sharp=10&s=00d77becbcc7cef074f4a5ae27a1c99f",
+   "description": "Connect, Collaborate & Grow with Inspiring Women in Business, Tech & Entrepreneurship!"
+  },
+  {
    "id": "eventbrite:2003144291499",
    "source": "eventbrite",
    "title": "San Diego Women in Tech: Founders & Professionals Networking Night",
@@ -242,6 +188,19 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195370375%2F2682446774211%2F1%2Foriginal.20261008-143732?auto=format%2Ccompress&q=75&sharp=10&s=a1dc0844b8cb6da5bb0e38931d353b67",
    "description": "Connect with women in tech, startups, and innovation. Network, share ideas, and build meaningful professional relationships."
+  },
+  {
+   "id": "eventbrite:2004063558050",
+   "source": "eventbrite",
+   "title": "Women in AI, Tech & Digital Innovation Networking San Diego",
+   "start": "2026-12-15T03:00:00.000Z",
+   "end": "2026-12-15T05:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-san-diego-tickets-2004063558050",
+   "venue": "830 25th St, Counterpoint, 830 25th Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198789143%2F2108009601763%2F1%2Foriginal.20261127-152147?auto=format%2Ccompress&q=75&sharp=10&s=30f72af1a4052d7357ec39ad0e0a61d4",
+   "description": "Connect with inspiring women in artificial intelligence, technology, startups and digital innovation!"
   },
   {
    "id": "meetup:317581588",
@@ -324,6 +283,34 @@
    "description": "Connect, converse, and unwind with Biointron at AET 2026!"
   },
   {
+   "id": "meetup:317059915",
+   "source": "meetup",
+   "title": "Tech Startups, Investors, Experts Networking & Pitch Event",
+   "start": "2026-12-16T03:00:00.000Z",
+   "end": "2026-12-16T05:00:00.000Z",
+   "url": "https://www.meetup.com/san-diego-startups-pitch-and-networking-group/events/317059915/",
+   "organizer": "San Diego Startups Pitch and Networking Group",
+   "venue": "Craft & Commerce, 675 W Beech St, San Diego, CA 92101, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://secure.meetupstatic.com/photos/event/1/c/e/3/highres_536707395.jpeg",
+   "description": "✨ To join this event, please make sure to book your ticket here 👉 https://www.eventbrite.com/e/san-diego-tech-startups-investors-experts-networking-pitch-event-tickets-2003199311064\n\nSpaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out!\n\nConnect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities.\nJoin us for a powerful evening designed for tech founders, investors, operators, and industry experts who want real conversations, real opportunities, and a space to showcase what…",
+   "free": true
+  },
+  {
+   "id": "eventbrite:2004513408565",
+   "source": "eventbrite",
+   "title": "San Diego Future Tech: Startups & Digital Innovation Networking Mixer",
+   "start": "2026-12-16T03:00:00.000Z",
+   "end": "2026-12-16T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-future-tech-startups-digital-innovation-networking-mixer-tickets-2004513408565",
+   "venue": "Stout Public House, 1125 Sixth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198739695%2F2682446774211%2F1%2Foriginal.20261126-123941?auto=format%2Ccompress&q=75&sharp=10&s=6fa8289674b2cc3dc76f0be242604be1",
+   "description": "Where bold ideas, emerging technologies and ambitious people come together."
+  },
+  {
    "id": "meetup:316844262",
    "source": "meetup",
    "title": "Open Models vs Closed AI - Beyond Gemini & Claude",
@@ -334,6 +321,33 @@
    "online": true,
    "image": "https://secure.meetupstatic.com/photos/event/c/6/2/a/highres_536450730.jpeg",
    "description": "The future of AI may come down to one fundamental question: Will AI be open—or controlled by a handful of companies?\n\nToday, many of the world’s most capable AI systems—such as ChatGPT, Claude, and Gemini—are developed behind closed doors. At the same time, open and open-weight models are rapidly gaining ground, allowing developers and organizations to download, modify, run, and build powerful AI systems themselves.\n\nIn this live online event, we’ll explore this growing divide: Open Models vs. Closed AI—and how the rise of open-weight models could reshape the future of artificial…",
+   "free": true
+  },
+  {
+   "id": "eventbrite:2004513397532",
+   "source": "eventbrite",
+   "title": "San Diego Tech Startups Networking & Elevator Pitches Event",
+   "start": "2026-12-16T03:00:00.000Z",
+   "end": "2026-12-16T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-networking-elevator-pitches-event-tickets-2004513397532",
+   "venue": "Stout Public House, 1125 Sixth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195776918%2F2977316171831%2F1%2Foriginal.20261014-132448?auto=format%2Ccompress&q=75&sharp=10&s=1c6011f39b6413251860bad6a833e09d",
+   "description": "Connect with Tech Founders, Entrepreneurs, Investors & Innovators — Network, Pitch & Discover New Opportunities!"
+  },
+  {
+   "id": "meetup:317589884",
+   "source": "meetup",
+   "title": "AI:  Will it kill us?",
+   "start": "2026-12-16T03:00:00.000Z",
+   "end": "2026-12-16T05:00:00.000Z",
+   "url": "https://www.meetup.com/philosophical-minds/events/317589884/",
+   "organizer": "Philosophical Minds",
+   "venue": "Los Reyes Bar and Grill, 2496 Broadway",
+   "city": "San Diego",
+   "online": false,
+   "description": "Although we discussed AI before, recent dramatic developments make it imperative to discuss again. Life and death, maybe?",
    "free": true
   },
   {
@@ -374,61 +388,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440126%2F2682446774211%2F1%2Foriginal.20261009-111403?auto=format%2Ccompress&q=75&sharp=10&s=183d2b72ddd1c9c9f3719ac7d74f30b3",
    "description": "Connect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
-  },
-  {
-   "id": "meetup:317059915",
-   "source": "meetup",
-   "title": "Tech Startups, Investors, Experts Networking & Pitch Event",
-   "start": "2026-12-16T03:00:00.000Z",
-   "end": "2026-12-16T05:00:00.000Z",
-   "url": "https://www.meetup.com/san-diego-startups-pitch-and-networking-group/events/317059915/",
-   "organizer": "San Diego Startups Pitch and Networking Group",
-   "venue": "Craft & Commerce, 675 W Beech St, San Diego, CA 92101, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/1/c/e/3/highres_536707395.jpeg",
-   "description": "✨ To join this event, please make sure to book your ticket here 👉 https://www.eventbrite.com/e/san-diego-tech-startups-investors-experts-networking-pitch-event-tickets-2003199311064\n\nSpaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out!\n\nConnect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities.\nJoin us for a powerful evening designed for tech founders, investors, operators, and industry experts who want real conversations, real opportunities, and a space to showcase what…",
-   "free": true
-  },
-  {
-   "id": "eventbrite:2004513408565",
-   "source": "eventbrite",
-   "title": "San Diego Future Tech: Startups & Digital Innovation Networking Mixer",
-   "start": "2026-12-16T03:00:00.000Z",
-   "end": "2026-12-16T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-future-tech-startups-digital-innovation-networking-mixer-tickets-2004513408565",
-   "venue": "Stout Public House, 1125 Sixth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198739695%2F2682446774211%2F1%2Foriginal.20261126-123941?auto=format%2Ccompress&q=75&sharp=10&s=6fa8289674b2cc3dc76f0be242604be1",
-   "description": "Where bold ideas, emerging technologies and ambitious people come together."
-  },
-  {
-   "id": "eventbrite:2004513397532",
-   "source": "eventbrite",
-   "title": "San Diego Tech Startups Networking & Elevator Pitches Event",
-   "start": "2026-12-16T03:00:00.000Z",
-   "end": "2026-12-16T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-networking-elevator-pitches-event-tickets-2004513397532",
-   "venue": "Stout Public House, 1125 Sixth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195776918%2F2977316171831%2F1%2Foriginal.20261014-132448?auto=format%2Ccompress&q=75&sharp=10&s=1c6011f39b6413251860bad6a833e09d",
-   "description": "Connect with Tech Founders, Entrepreneurs, Investors & Innovators — Network, Pitch & Discover New Opportunities!"
-  },
-  {
-   "id": "meetup:317589884",
-   "source": "meetup",
-   "title": "AI:  Will it kill us?",
-   "start": "2026-12-16T03:00:00.000Z",
-   "end": "2026-12-16T05:00:00.000Z",
-   "url": "https://www.meetup.com/philosophical-minds/events/317589884/",
-   "organizer": "Philosophical Minds",
-   "venue": "Los Reyes Bar and Grill, 2496 Broadway",
-   "city": "San Diego",
-   "online": false,
-   "description": "Although we discussed AI before, recent dramatic developments make it imperative to discuss again. Life and death, maybe?",
-   "free": true
   },
   {
    "id": "meetup:317565338",
@@ -473,19 +432,6 @@
    "free": true
   },
   {
-   "id": "eventbrite:2005488853146",
-   "source": "eventbrite",
-   "title": "Tech Networking Event In  San Diego",
-   "start": "2026-12-17T02:30:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-networking-event-in-san-diego-tickets-2005488853146",
-   "venue": "AleSmith Brewing Company, 9990 AleSmith Court",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F977847543%2F1924315149053%2F1%2Foriginal.20250307-120745?auto=format%2Ccompress&q=75&sharp=10&s=7018adf835b31ab95d30488bcb41b54e",
-   "description": "SAN DIEGO TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
-  },
-  {
    "id": "eventbrite:2005488930377",
    "source": "eventbrite",
    "title": "Entrepreneurs, Small Business & Startups Networking Event In San Diego",
@@ -499,19 +445,17 @@
    "description": "SAN DIEGO NETWORKING EVENT: This Is A PrePay Only Event. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
   },
   {
-   "id": "meetup:317510929",
-   "source": "meetup",
-   "title": "San Diego Arduino Enthusiasts",
-   "start": "2026-12-17T03:00:00.000Z",
+   "id": "eventbrite:2005488853146",
+   "source": "eventbrite",
+   "title": "Tech Networking Event In  San Diego",
+   "start": "2026-12-17T02:30:00.000Z",
    "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.meetup.com/makers-of-san-diego/events/317510929/",
-   "organizer": "Makers of San Diego",
-   "venue": "STEAL AND ESCAPE - Escape Room Adventure in San Diego, 2602 Transportation Ave Suite B",
+   "url": "https://www.eventbrite.com/e/tech-networking-event-in-san-diego-tickets-2005488853146",
+   "venue": "AleSmith Brewing Company, 9990 AleSmith Court",
    "city": "San Diego",
    "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/c/2/0/5/highres_517549669.jpeg",
-   "description": "Join us at the monthly meeting. 7pm on the third Wednesday.\n\nAt this end of year meeting we host a Parts Swap Meet for you to trade, barter, or exchange unused components, gear, spare parts and equipment directly to share with other electronics enthusiasts to reduce your parts collection that may be gathering dust.\nThere will also be refreshments and snacks.\n\nThe Arduino Enthusiasts are a group that get together monthly to talk, share ideas, experiences, and code for electronics projects (many Arduino-based), while making friends. This is meant to be a low stakes space to casually talk about…",
-   "free": true
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F977847543%2F1924315149053%2F1%2Foriginal.20250307-120745?auto=format%2Ccompress&q=75&sharp=10&s=7018adf835b31ab95d30488bcb41b54e",
+   "description": "SAN DIEGO TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
   },
   {
    "id": "meetup:317510928",
@@ -525,6 +469,21 @@
    "city": "National City",
    "online": false,
    "image": "https://secure.meetupstatic.com/photos/event/6/c/6/b/highres_525027755.jpeg",
+   "description": "Join us at the monthly meeting. 7pm on the third Wednesday.\n\nAt this end of year meeting we host a Parts Swap Meet for you to trade, barter, or exchange unused components, gear, spare parts and equipment directly to share with other electronics enthusiasts to reduce your parts collection that may be gathering dust.\nThere will also be refreshments and snacks.\n\nThe Arduino Enthusiasts are a group that get together monthly to talk, share ideas, experiences, and code for electronics projects (many Arduino-based), while making friends. This is meant to be a low stakes space to casually talk about…",
+   "free": true
+  },
+  {
+   "id": "meetup:317510929",
+   "source": "meetup",
+   "title": "San Diego Arduino Enthusiasts",
+   "start": "2026-12-17T03:00:00.000Z",
+   "end": "2026-12-17T05:00:00.000Z",
+   "url": "https://www.meetup.com/makers-of-san-diego/events/317510929/",
+   "organizer": "Makers of San Diego",
+   "venue": "STEAL AND ESCAPE - Escape Room Adventure in San Diego, 2602 Transportation Ave Suite B",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://secure.meetupstatic.com/photos/event/c/2/0/5/highres_517549669.jpeg",
    "description": "Join us at the monthly meeting. 7pm on the third Wednesday.\n\nAt this end of year meeting we host a Parts Swap Meet for you to trade, barter, or exchange unused components, gear, spare parts and equipment directly to share with other electronics enthusiasts to reduce your parts collection that may be gathering dust.\nThere will also be refreshments and snacks.\n\nThe Arduino Enthusiasts are a group that get together monthly to talk, share ideas, experiences, and code for electronics projects (many Arduino-based), while making friends. This is meant to be a low stakes space to casually talk about…",
    "free": true
   },
@@ -568,6 +527,19 @@
    "description": "Come be a part of the first launch of The Skydial with The Skydial: Blu edition, featuring Ethan Blu's transcendent circle."
   },
   {
+   "id": "meetup:312625656",
+   "source": "meetup",
+   "title": "Stock Talk",
+   "start": "2026-12-18T03:00:00.000Z",
+   "end": "2026-12-18T05:00:00.000Z",
+   "url": "https://www.meetup.com/sdbell/events/312625656/",
+   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
+   "online": true,
+   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
+   "description": "Join us as we talk about the Stock Market and Crypto!",
+   "free": true
+  },
+  {
    "id": "luma:evt-BqPvZWdx9QRadIG",
    "source": "luma",
    "title": "Paper Club #8: Universal Knowledge Graphs",
@@ -580,19 +552,6 @@
    "online": false,
    "image": "https://images.lumacdn.com/event-covers/9i/d179e163-e7b9-45a1-ab0b-164dd48dd42c.png",
    "description": "DEVx is San Diego's tech community for makers who care about solving problems and growing with eachother.",
-   "free": true
-  },
-  {
-   "id": "meetup:312625656",
-   "source": "meetup",
-   "title": "Stock Talk",
-   "start": "2026-12-18T03:00:00.000Z",
-   "end": "2026-12-18T05:00:00.000Z",
-   "url": "https://www.meetup.com/sdbell/events/312625656/",
-   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
-   "description": "Join us as we talk about the Stock Market and Crypto!",
    "free": true
   },
   {
@@ -662,6 +621,19 @@
    "description": "Enjoy after day 2"
   },
   {
+   "id": "eventbrite:2004946837964",
+   "source": "eventbrite",
+   "title": "BioTech, MedTech, Pharma Networking & Pitch Event San Diego",
+   "start": "2027-01-12T03:00:00.000Z",
+   "end": "2027-01-12T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/biotech-medtech-pharma-networking-pitch-event-san-diego-tickets-2004946837964",
+   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195864398%2F2108009601763%2F1%2Foriginal.20261015-135012?auto=format%2Ccompress&q=75&sharp=10&s=46cf80a572854a4de7665af52d607e6c",
+   "description": "Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  },
+  {
    "id": "eventbrite:2005028572434",
    "source": "eventbrite",
    "title": "Pharma & Life Sciences Industry Networking & Pitch Event San Diego",
@@ -699,19 +671,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195862651%2F2682446774211%2F1%2Foriginal.20261015-132712?auto=format%2Ccompress&q=75&sharp=10&s=16a9199a1ae0e06456e2da4ddafc7465",
    "description": "Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
-  },
-  {
-   "id": "eventbrite:2004946837964",
-   "source": "eventbrite",
-   "title": "BioTech, MedTech, Pharma Networking & Pitch Event San Diego",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/biotech-medtech-pharma-networking-pitch-event-san-diego-tickets-2004946837964",
-   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195864398%2F2108009601763%2F1%2Foriginal.20261015-135012?auto=format%2Ccompress&q=75&sharp=10&s=46cf80a572854a4de7665af52d607e6c",
-   "description": "Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
   },
   {
    "id": "eventbrite:2004946669460",
@@ -781,6 +740,19 @@
    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
   },
   {
+   "id": "eventbrite:2003306249921",
+   "source": "eventbrite",
+   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T04:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
+   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
+  },
+  {
    "id": "luma:evt-SNrJND5nw1czN88",
    "source": "luma",
    "title": "Founders Live San Diego",
@@ -809,17 +781,18 @@
    "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
   },
   {
-   "id": "eventbrite:2003306249921",
-   "source": "eventbrite",
-   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
+   "id": "luma:evt-v22AaSZCgHLVEqW",
+   "source": "luma",
+   "title": "Authors Night | Live",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T03:00:00.000Z",
+   "url": "https://luma.com/jv96ryhh",
+   "organizer": "Athena",
+   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
-   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
+   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
+   "free": false
   },
   {
    "id": "luma:evt-2iFSmZBTEoZRBQ5",
@@ -834,20 +807,6 @@
    "image": "https://images.lumacdn.com/uploads/x9/47d61dc5-1a23-4c06-88e5-76d9ca5bbf4f.png",
    "description": "Intuit is committed to open source. We maintain and contribute to many tools and actively participate in communities including CNCF, Istio, GraphQL, Web, and Mobile ecosystems. Let's meetup, devs!",
    "free": true
-  },
-  {
-   "id": "luma:evt-v22AaSZCgHLVEqW",
-   "source": "luma",
-   "title": "Authors Night | Live",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T03:00:00.000Z",
-   "url": "https://luma.com/jv96ryhh",
-   "organizer": "Athena",
-   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
-   "free": false
   },
   {
    "id": "eventbrite:2000364213210",
