@@ -1,24 +1,11 @@
 {
- "updated": "2026-12-16T08:42:10.637084Z",
+ "updated": "2026-12-16T21:13:06.106338Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
-  "luma": 13
+  "luma": 14
  },
  "events": [
-  {
-   "id": "meetup:317565338",
-   "source": "meetup",
-   "title": "[ONLINE] BNI Carmel Valley - Networking, Introductions, and Business Referrals",
-   "start": "2026-12-16T14:45:00.000Z",
-   "end": "2026-12-16T16:45:00.000Z",
-   "url": "https://www.meetup.com/san-diego-entrepreneur-network/events/317565338/",
-   "organizer": "San Diego Entrepreneur Network",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/5/1/1/0/highres_537200752.jpeg",
-   "description": "Leaders from the local business community meet regularly to maintain a pulse on local business, build professional relationships, and increase the impact of their own endeavors via personal introductions and warm referrals.\n\nThis group was established in 2001 to help local professionals increase their influence and impact through a structured, positive and professional environment enabling the development of long-term, meaningful relationships with quality business professionals from the nearby community.\n\nEach week regular participants and visitors all have a brief opportunity to share trends…",
-   "free": true
-  },
   {
    "id": "luma:evt-6hLKFLf37LJE4yB",
    "source": "luma",
@@ -144,6 +131,19 @@
    "description": "Come be a part of the first launch of The Skydial with The Skydial: Blu edition, featuring Ethan Blu's transcendent circle."
   },
   {
+   "id": "meetup:312625656",
+   "source": "meetup",
+   "title": "Stock Talk",
+   "start": "2026-12-18T03:00:00.000Z",
+   "end": "2026-12-18T05:00:00.000Z",
+   "url": "https://www.meetup.com/sdbell/events/312625656/",
+   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
+   "online": true,
+   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
+   "description": "Join us as we talk about the Stock Market and Crypto!",
+   "free": true
+  },
+  {
    "id": "luma:evt-BqPvZWdx9QRadIG",
    "source": "luma",
    "title": "Paper Club #8: Universal Knowledge Graphs",
@@ -156,19 +156,6 @@
    "online": false,
    "image": "https://images.lumacdn.com/event-covers/9i/d179e163-e7b9-45a1-ab0b-164dd48dd42c.png",
    "description": "DEVx is San Diego's tech community for makers who care about solving problems and growing with eachother.",
-   "free": true
-  },
-  {
-   "id": "meetup:312625656",
-   "source": "meetup",
-   "title": "Stock Talk",
-   "start": "2026-12-18T03:00:00.000Z",
-   "end": "2026-12-18T05:00:00.000Z",
-   "url": "https://www.meetup.com/sdbell/events/312625656/",
-   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
-   "description": "Join us as we talk about the Stock Market and Crypto!",
    "free": true
   },
   {
@@ -412,19 +399,6 @@
    "free": false
   },
   {
-   "id": "eventbrite:2000364213210",
-   "source": "eventbrite",
-   "title": "HUSTLE San Diego Entrepreneur Networking Event",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T04:00:00.000Z",
-   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
-   "description": "HUSTLE San Diego Entrepreneur Networking Event"
-  },
-  {
    "id": "luma:evt-2iFSmZBTEoZRBQ5",
    "source": "luma",
    "title": "Open Source & AI - San Diego",
@@ -437,6 +411,19 @@
    "image": "https://images.lumacdn.com/uploads/x9/47d61dc5-1a23-4c06-88e5-76d9ca5bbf4f.png",
    "description": "Intuit is committed to open source. We maintain and contribute to many tools and actively participate in communities including CNCF, Istio, GraphQL, Web, and Mobile ecosystems. Let's meetup, devs!",
    "free": true
+  },
+  {
+   "id": "eventbrite:2000364213210",
+   "source": "eventbrite",
+   "title": "HUSTLE San Diego Entrepreneur Networking Event",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T04:00:00.000Z",
+   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
+   "description": "HUSTLE San Diego Entrepreneur Networking Event"
   },
   {
    "id": "eventbrite:2005172045566",
@@ -480,19 +467,6 @@
    "description": "Connect with startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
   },
   {
-   "id": "eventbrite:2003770824476",
-   "source": "eventbrite",
-   "title": "San Diego Startup Founders, Innovators & Investors Networking Night",
-   "start": "2027-01-20T03:00:00.000Z",
-   "end": "2027-01-20T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-startup-founders-innovators-investors-networking-night-tickets-2003770824476",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198685849%2F2977316171831%2F1%2Foriginal.20261125-152444?auto=format%2Ccompress&q=75&sharp=10&s=6d4e4b677957ab9b88fff0ce2f47f440",
-   "description": "Connect with ambitious startup founders, entrepreneurs, innovators, investors and business professionals!"
-  },
-  {
    "id": "eventbrite:2005506042560",
    "source": "eventbrite",
    "title": "San Diego Business, Startups & Innovation Networking Night",
@@ -504,6 +478,19 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783077%2F2682446774211%2F1%2Foriginal.20261127-125526?auto=format%2Ccompress&q=75&sharp=10&s=6ff3ced8ca87d80b21fb12502baafd57",
    "description": "New connections. Fresh ideas. Endless business possibilities."
+  },
+  {
+   "id": "eventbrite:2003770824476",
+   "source": "eventbrite",
+   "title": "San Diego Startup Founders, Innovators & Investors Networking Night",
+   "start": "2027-01-20T03:00:00.000Z",
+   "end": "2027-01-20T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-startup-founders-innovators-investors-networking-night-tickets-2003770824476",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198685849%2F2977316171831%2F1%2Foriginal.20261125-152444?auto=format%2Ccompress&q=75&sharp=10&s=6d4e4b677957ab9b88fff0ce2f47f440",
+   "description": "Connect with ambitious startup founders, entrepreneurs, innovators, investors and business professionals!"
   },
   {
    "id": "luma:evt-9LsNFbawoHCSTwv",
@@ -518,6 +505,21 @@
    "online": false,
    "image": "https://images.lumacdn.com/uploads/up/7af84fd5-4492-4221-9f5c-23339eb90fc3.jpg",
    "description": "Advancing responsible AI through education, research, and community engagement. Explore our workshops, webinars, and events.",
+   "free": true
+  },
+  {
+   "id": "luma:evt-b32TyAcfBhOPsar",
+   "source": "luma",
+   "title": "Cleantech Connections: A Welcome Brunch",
+   "start": "2027-01-25T19:00:00.000Z",
+   "end": "2027-01-25T21:00:00.000Z",
+   "url": "https://luma.com/a4kvn2ez",
+   "organizer": "Women in Cleantech and Sustainability",
+   "venue": "Paradise Point Resort & Spa, 1404 Vacation Rd, San Diego, CA 92109, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/t5/e98d951e-29e3-4c45-8056-9d925832a545.png",
+   "description": "Women in Cleantech and Sustainability fosters an influential network of professionals to further the roles of women in growing the green economy and making a positive impact on the environment.",
    "free": true
   },
   {
