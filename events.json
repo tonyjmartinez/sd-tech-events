@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:05:53.948759Z",
+ "updated": "2026-12-17T13:25:50.418728Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
@@ -46,19 +46,6 @@
    "description": "Come be a part of the first launch of The Skydial with The Skydial: Blu edition, featuring Ethan Blu's transcendent circle."
   },
   {
-   "id": "meetup:312625656",
-   "source": "meetup",
-   "title": "Stock Talk",
-   "start": "2026-12-18T03:00:00.000Z",
-   "end": "2026-12-18T05:00:00.000Z",
-   "url": "https://www.meetup.com/sdbell/events/312625656/",
-   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
-   "description": "Join us as we talk about the Stock Market and Crypto!",
-   "free": true
-  },
-  {
    "id": "luma:evt-BqPvZWdx9QRadIG",
    "source": "luma",
    "title": "Paper Club #8: Universal Knowledge Graphs",
@@ -71,6 +58,19 @@
    "online": false,
    "image": "https://images.lumacdn.com/event-covers/9i/d179e163-e7b9-45a1-ab0b-164dd48dd42c.png",
    "description": "DEVx is San Diego's tech community for makers who care about solving problems and growing with eachother.",
+   "free": true
+  },
+  {
+   "id": "meetup:312625656",
+   "source": "meetup",
+   "title": "Stock Talk",
+   "start": "2026-12-18T03:00:00.000Z",
+   "end": "2026-12-18T05:00:00.000Z",
+   "url": "https://www.meetup.com/sdbell/events/312625656/",
+   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
+   "online": true,
+   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
+   "description": "Join us as we talk about the Stock Market and Crypto!",
    "free": true
   },
   {
@@ -246,6 +246,32 @@
    "free": true
   },
   {
+   "id": "eventbrite:2003306354233",
+   "source": "eventbrite",
+   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T04:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
+   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
+  },
+  {
+   "id": "eventbrite:2003306249921",
+   "source": "eventbrite",
+   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T04:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
+   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
+  },
+  {
    "id": "luma:evt-SNrJND5nw1czN88",
    "source": "luma",
    "title": "Founders Live San Diego",
@@ -274,32 +300,6 @@
    "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
   },
   {
-   "id": "eventbrite:2003306249921",
-   "source": "eventbrite",
-   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
-   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
-  },
-  {
-   "id": "eventbrite:2003306354233",
-   "source": "eventbrite",
-   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
-   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
-  },
-  {
    "id": "luma:evt-2iFSmZBTEoZRBQ5",
    "source": "luma",
    "title": "Open Source & AI - San Diego",
@@ -314,6 +314,19 @@
    "free": true
   },
   {
+   "id": "eventbrite:2000364213210",
+   "source": "eventbrite",
+   "title": "HUSTLE San Diego Entrepreneur Networking Event",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T04:00:00.000Z",
+   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
+   "description": "HUSTLE San Diego Entrepreneur Networking Event"
+  },
+  {
    "id": "luma:evt-v22AaSZCgHLVEqW",
    "source": "luma",
    "title": "Authors Night | Live",
@@ -326,19 +339,6 @@
    "online": false,
    "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
    "free": false
-  },
-  {
-   "id": "eventbrite:2000364213210",
-   "source": "eventbrite",
-   "title": "HUSTLE San Diego Entrepreneur Networking Event",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T04:00:00.000Z",
-   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
-   "description": "HUSTLE San Diego Entrepreneur Networking Event"
   },
   {
    "id": "eventbrite:2005172045566",
@@ -369,6 +369,19 @@
    "free": true
   },
   {
+   "id": "eventbrite:2003770824476",
+   "source": "eventbrite",
+   "title": "San Diego Startup Founders, Innovators & Investors Networking Night",
+   "start": "2027-01-20T03:00:00.000Z",
+   "end": "2027-01-20T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-startup-founders-innovators-investors-networking-night-tickets-2003770824476",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198685849%2F2977316171831%2F1%2Foriginal.20261125-152444?auto=format%2Ccompress&q=75&sharp=10&s=6d4e4b677957ab9b88fff0ce2f47f440",
+   "description": "Connect with ambitious startup founders, entrepreneurs, innovators, investors and business professionals!"
+  },
+  {
    "id": "eventbrite:2003768065223",
    "source": "eventbrite",
    "title": "San Diego Startups, Investors, Professionals: Pitch & Networking Event",
@@ -393,19 +406,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783077%2F2682446774211%2F1%2Foriginal.20261127-125526?auto=format%2Ccompress&q=75&sharp=10&s=6ff3ced8ca87d80b21fb12502baafd57",
    "description": "New connections. Fresh ideas. Endless business possibilities."
-  },
-  {
-   "id": "eventbrite:2003770824476",
-   "source": "eventbrite",
-   "title": "San Diego Startup Founders, Innovators & Investors Networking Night",
-   "start": "2027-01-20T03:00:00.000Z",
-   "end": "2027-01-20T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-startup-founders-innovators-investors-networking-night-tickets-2003770824476",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198685849%2F2977316171831%2F1%2Foriginal.20261125-152444?auto=format%2Ccompress&q=75&sharp=10&s=6d4e4b677957ab9b88fff0ce2f47f440",
-   "description": "Connect with ambitious startup founders, entrepreneurs, innovators, investors and business professionals!"
   },
   {
    "id": "luma:evt-9LsNFbawoHCSTwv",
