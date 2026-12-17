@@ -1,96 +1,11 @@
 {
- "updated": "2026-12-16T21:13:06.106338Z",
+ "updated": "2026-12-17T06:05:53.948759Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
-  "luma": 14
+  "luma": 13
  },
  "events": [
-  {
-   "id": "luma:evt-6hLKFLf37LJE4yB",
-   "source": "luma",
-   "title": "Escondido Bitcoin Meetup",
-   "start": "2026-12-17T01:00:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://luma.com/0tppaacm",
-   "organizer": "Escondido Bitcoin Meetup",
-   "venue": "Goli, 18021 Calle Ambiente Suite 403, Rancho Santa Fe, CA 92067, USA",
-   "city": "Rancho Santa Fe",
-   "online": false,
-   "image": "https://images.lumacdn.com/event-covers/ol/60366d34-7f13-47a3-a21d-458851c57010.jpg",
-   "free": true
-  },
-  {
-   "id": "meetup:317332345",
-   "source": "meetup",
-   "title": "San Diego Cyber Group Meetup (December 2026 event)",
-   "start": "2026-12-17T02:00:00.000Z",
-   "end": "2026-12-17T04:00:00.000Z",
-   "url": "https://www.meetup.com/san-diego-cyber-meetup/events/317332345/",
-   "organizer": "San Diego Cyber Group",
-   "venue": "Novo Brazil Brewing Mission Valley, 1640 Camino Del Rio N suite 341",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/5/e/9/3/highres_537024211.jpeg",
-   "description": "This is a fun meetup for the San Diego cyber community. Hosted by David Spark of the CISO Series. We'll have conversations about cyber, a few silly games, and a guided discussion.\n\nWe're open to your suggestions.\nAnd we're looking for help. Message us if you'd like to get involved in the event.\n\nWe'll have food and drink for the first 80 people who show up!\n\nThis event is ONLY for people who work in cybersecurity or who are studying cybersecurity.\n\nHUGE thanks to our sponsor, IONIX.",
-   "free": true
-  },
-  {
-   "id": "eventbrite:2005488930377",
-   "source": "eventbrite",
-   "title": "Entrepreneurs, Small Business & Startups Networking Event In San Diego",
-   "start": "2026-12-17T02:30:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/entrepreneurs-small-business-startups-networking-event-in-san-diego-tickets-2005488930377",
-   "venue": "AleSmith Brewing Company, 9990 AleSmith Court",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F991460693%2F1924315149053%2F1%2Foriginal.20250324-185914?auto=format%2Ccompress&q=75&sharp=10&s=9c6fa1ed58cb09f4f38b96895f7e9c64",
-   "description": "SAN DIEGO NETWORKING EVENT: This Is A PrePay Only Event. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
-  },
-  {
-   "id": "eventbrite:2005488853146",
-   "source": "eventbrite",
-   "title": "Tech Networking Event In  San Diego",
-   "start": "2026-12-17T02:30:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-networking-event-in-san-diego-tickets-2005488853146",
-   "venue": "AleSmith Brewing Company, 9990 AleSmith Court",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F977847543%2F1924315149053%2F1%2Foriginal.20250307-120745?auto=format%2Ccompress&q=75&sharp=10&s=7018adf835b31ab95d30488bcb41b54e",
-   "description": "SAN DIEGO TECH NETWORKING EVENT. You Have To Get Tickets Here Online In Advance. Tickets Not Available At Venue Door"
-  },
-  {
-   "id": "meetup:317510928",
-   "source": "meetup",
-   "title": "San Diego Arduino Enthusiasts meetup",
-   "start": "2026-12-17T03:00:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.meetup.com/fab-lab-san-diego/events/317510928/",
-   "organizer": "FAB LAB San Diego",
-   "venue": "Steal and Escape, 2602 Transportation Ave Suite A",
-   "city": "National City",
-   "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/6/c/6/b/highres_525027755.jpeg",
-   "description": "Join us at the monthly meeting. 7pm on the third Wednesday.\n\nAt this end of year meeting we host a Parts Swap Meet for you to trade, barter, or exchange unused components, gear, spare parts and equipment directly to share with other electronics enthusiasts to reduce your parts collection that may be gathering dust.\nThere will also be refreshments and snacks.\n\nThe Arduino Enthusiasts are a group that get together monthly to talk, share ideas, experiences, and code for electronics projects (many Arduino-based), while making friends. This is meant to be a low stakes space to casually talk about…",
-   "free": true
-  },
-  {
-   "id": "meetup:317510929",
-   "source": "meetup",
-   "title": "San Diego Arduino Enthusiasts",
-   "start": "2026-12-17T03:00:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
-   "url": "https://www.meetup.com/makers-of-san-diego/events/317510929/",
-   "organizer": "Makers of San Diego",
-   "venue": "STEAL AND ESCAPE - Escape Room Adventure in San Diego, 2602 Transportation Ave Suite B",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://secure.meetupstatic.com/photos/event/c/2/0/5/highres_517549669.jpeg",
-   "description": "Join us at the monthly meeting. 7pm on the third Wednesday.\n\nAt this end of year meeting we host a Parts Swap Meet for you to trade, barter, or exchange unused components, gear, spare parts and equipment directly to share with other electronics enthusiasts to reduce your parts collection that may be gathering dust.\nThere will also be refreshments and snacks.\n\nThe Arduino Enthusiasts are a group that get together monthly to talk, share ideas, experiences, and code for electronics projects (many Arduino-based), while making friends. This is meant to be a low stakes space to casually talk about…",
-   "free": true
-  },
   {
    "id": "eventbrite:2005410846827",
    "source": "eventbrite",
@@ -225,6 +140,19 @@
    "description": "Enjoy after day 2"
   },
   {
+   "id": "eventbrite:2004946837964",
+   "source": "eventbrite",
+   "title": "BioTech, MedTech, Pharma Networking & Pitch Event San Diego",
+   "start": "2027-01-12T03:00:00.000Z",
+   "end": "2027-01-12T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/biotech-medtech-pharma-networking-pitch-event-san-diego-tickets-2004946837964",
+   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195864398%2F2108009601763%2F1%2Foriginal.20261015-135012?auto=format%2Ccompress&q=75&sharp=10&s=46cf80a572854a4de7665af52d607e6c",
+   "description": "Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  },
+  {
    "id": "eventbrite:2004946585208",
    "source": "eventbrite",
    "title": "San Diego BioTech, Pharma, MedTech Networking & Pitch Mixer",
@@ -236,32 +164,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195862651%2F2682446774211%2F1%2Foriginal.20261015-132712?auto=format%2Ccompress&q=75&sharp=10&s=16a9199a1ae0e06456e2da4ddafc7465",
    "description": "Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
-  },
-  {
-   "id": "eventbrite:2004949872039",
-   "source": "eventbrite",
-   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
-   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
-   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
-  },
-  {
-   "id": "eventbrite:2005028572434",
-   "source": "eventbrite",
-   "title": "Pharma & Life Sciences Industry Networking & Pitch Event San Diego",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/pharma-life-sciences-industry-networking-pitch-event-san-diego-tickets-2005028572434",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198238103%2F2108009601763%2F1%2Foriginal.20261118-131420?auto=format%2Ccompress&q=75&sharp=10&s=fd10e2f1e3719b866df2d258bedc7db3",
-   "description": "Expand your professional network within the pharmaceutical and life sciences industries."
   },
   {
    "id": "eventbrite:2004946669460",
@@ -277,17 +179,30 @@
    "description": "Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
   },
   {
-   "id": "eventbrite:2004946837964",
+   "id": "eventbrite:2005028572434",
    "source": "eventbrite",
-   "title": "BioTech, MedTech, Pharma Networking & Pitch Event San Diego",
+   "title": "Pharma & Life Sciences Industry Networking & Pitch Event San Diego",
    "start": "2027-01-12T03:00:00.000Z",
    "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/biotech-medtech-pharma-networking-pitch-event-san-diego-tickets-2004946837964",
+   "url": "https://www.eventbrite.com/e/pharma-life-sciences-industry-networking-pitch-event-san-diego-tickets-2005028572434",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198238103%2F2108009601763%2F1%2Foriginal.20261118-131420?auto=format%2Ccompress&q=75&sharp=10&s=fd10e2f1e3719b866df2d258bedc7db3",
+   "description": "Expand your professional network within the pharmaceutical and life sciences industries."
+  },
+  {
+   "id": "eventbrite:2004949872039",
+   "source": "eventbrite",
+   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
+   "start": "2027-01-12T03:00:00.000Z",
+   "end": "2027-01-12T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
    "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195864398%2F2108009601763%2F1%2Foriginal.20261015-135012?auto=format%2Ccompress&q=75&sharp=10&s=46cf80a572854a4de7665af52d607e6c",
-   "description": "Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
+   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
   },
   {
    "id": "luma:evt-jcOSGLXu3MUqFPF",
@@ -385,20 +300,6 @@
    "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
   },
   {
-   "id": "luma:evt-v22AaSZCgHLVEqW",
-   "source": "luma",
-   "title": "Authors Night | Live",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T03:00:00.000Z",
-   "url": "https://luma.com/jv96ryhh",
-   "organizer": "Athena",
-   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
-   "free": false
-  },
-  {
    "id": "luma:evt-2iFSmZBTEoZRBQ5",
    "source": "luma",
    "title": "Open Source & AI - San Diego",
@@ -411,6 +312,20 @@
    "image": "https://images.lumacdn.com/uploads/x9/47d61dc5-1a23-4c06-88e5-76d9ca5bbf4f.png",
    "description": "Intuit is committed to open source. We maintain and contribute to many tools and actively participate in communities including CNCF, Istio, GraphQL, Web, and Mobile ecosystems. Let's meetup, devs!",
    "free": true
+  },
+  {
+   "id": "luma:evt-v22AaSZCgHLVEqW",
+   "source": "luma",
+   "title": "Authors Night | Live",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T03:00:00.000Z",
+   "url": "https://luma.com/jv96ryhh",
+   "organizer": "Athena",
+   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
+   "free": false
   },
   {
    "id": "eventbrite:2000364213210",
