@@ -1,65 +1,11 @@
 {
- "updated": "2026-12-17T22:14:53.775524Z",
+ "updated": "2026-12-18T05:36:19.154678Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
-  "luma": 15
+  "luma": 14
  },
  "events": [
-  {
-   "id": "eventbrite:2004056967337",
-   "source": "eventbrite",
-   "title": "Practical AI Automation Lab",
-   "start": "2026-12-17T21:30:00.000Z",
-   "end": "2026-12-18T00:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/practical-ai-automation-lab-tickets-2004056967337",
-   "venue": "Firestation Innovation Coworking, 4704 College Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196834679%2F3011124029767%2F1%2Foriginal.20261029-075020?auto=format%2Ccompress&q=75&sharp=10&s=ff699da3027d003b390285f270c85ba4",
-   "description": "No hype. No complex jargon. Build a practical AI-assisted workflow, test it safely, and leave with a clear implementation plan for you"
-  },
-  {
-   "id": "eventbrite:2005422018241",
-   "source": "eventbrite",
-   "title": "The Skydial: Launch",
-   "start": "2026-12-18T02:00:00.000Z",
-   "end": "2026-12-18T04:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/the-skydial-launch-tickets-2005422018241",
-   "venue": "Ethan Blu Transcendent Art Gallery, 415 South Cedros Avenue",
-   "city": "Solana Beach",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198642884%2F281851244%2F1%2Foriginal.20261124-214750?auto=format%2Ccompress&q=75&sharp=10&s=d071e0f588c2535e2b1ade6a40dddc46",
-   "description": "Come be a part of the first launch of The Skydial with The Skydial: Blu edition, featuring Ethan Blu's transcendent circle."
-  },
-  {
-   "id": "luma:evt-BqPvZWdx9QRadIG",
-   "source": "luma",
-   "title": "Paper Club #8: Universal Knowledge Graphs",
-   "start": "2026-12-18T03:00:00.000Z",
-   "end": "2026-12-18T05:00:00.000Z",
-   "url": "https://luma.com/devx-paper-club-dec-17-2026",
-   "organizer": "DEVx",
-   "venue": "11988 El Camino Real, San Diego, CA 92130, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/event-covers/9i/d179e163-e7b9-45a1-ab0b-164dd48dd42c.png",
-   "description": "DEVx is San Diego's tech community for makers who care about solving problems and growing with eachother.",
-   "free": true
-  },
-  {
-   "id": "meetup:312625656",
-   "source": "meetup",
-   "title": "Stock Talk",
-   "start": "2026-12-18T03:00:00.000Z",
-   "end": "2026-12-18T05:00:00.000Z",
-   "url": "https://www.meetup.com/sdbell/events/312625656/",
-   "organizer": "Black Entrepreneurs Leaders & Learners (BELL)",
-   "online": true,
-   "image": "https://secure.meetupstatic.com/photos/event/5/9/4/2/highres_509062850.jpeg",
-   "description": "Join us as we talk about the Stock Market and Crypto!",
-   "free": true
-  },
   {
    "id": "eventbrite:2001256694646",
    "source": "eventbrite",
@@ -155,30 +101,17 @@
    "description": "Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
   },
   {
-   "id": "eventbrite:2004946585208",
+   "id": "eventbrite:2004949872039",
    "source": "eventbrite",
-   "title": "San Diego BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
    "start": "2027-01-12T03:00:00.000Z",
    "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-biotech-pharma-medtech-networking-pitch-mixer-tickets-2004946585208",
-   "venue": "Craft & Commerce, 675 West Beech Street",
+   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
+   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195862651%2F2682446774211%2F1%2Foriginal.20261015-132712?auto=format%2Ccompress&q=75&sharp=10&s=16a9199a1ae0e06456e2da4ddafc7465",
-   "description": "Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
-  },
-  {
-   "id": "eventbrite:2004946669460",
-   "source": "eventbrite",
-   "title": "San Diego BioTech, Life Sciences, Healthcare Industry Networking Event",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-biotech-life-sciences-healthcare-industry-networking-event-tickets-2004946669460",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195869542%2F2977316171831%2F1%2Foriginal.20261015-145004?auto=format%2Ccompress&q=75&sharp=10&s=728037bef0a695e35c2ec18ed434cff1",
-   "description": "Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
+   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
   },
   {
    "id": "eventbrite:2005028572434",
@@ -194,17 +127,30 @@
    "description": "Expand your professional network within the pharmaceutical and life sciences industries."
   },
   {
-   "id": "eventbrite:2004949872039",
+   "id": "eventbrite:2004946669460",
    "source": "eventbrite",
-   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
+   "title": "San Diego BioTech, Life Sciences, Healthcare Industry Networking Event",
    "start": "2027-01-12T03:00:00.000Z",
    "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
-   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
+   "url": "https://www.eventbrite.com/e/san-diego-biotech-life-sciences-healthcare-industry-networking-event-tickets-2004946669460",
+   "venue": "Craft & Commerce, 675 West Beech Street",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
-   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195869542%2F2977316171831%2F1%2Foriginal.20261015-145004?auto=format%2Ccompress&q=75&sharp=10&s=728037bef0a695e35c2ec18ed434cff1",
+   "description": "Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  },
+  {
+   "id": "eventbrite:2004946585208",
+   "source": "eventbrite",
+   "title": "San Diego BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "start": "2027-01-12T03:00:00.000Z",
+   "end": "2027-01-12T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-biotech-pharma-medtech-networking-pitch-mixer-tickets-2004946585208",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195862651%2F2682446774211%2F1%2Foriginal.20261015-132712?auto=format%2Ccompress&q=75&sharp=10&s=16a9199a1ae0e06456e2da4ddafc7465",
+   "description": "Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
   },
   {
    "id": "luma:evt-jcOSGLXu3MUqFPF",
@@ -248,17 +194,17 @@
    "free": true
   },
   {
-   "id": "eventbrite:2003306327152",
+   "id": "eventbrite:2003306354233",
    "source": "eventbrite",
-   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
+   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
    "start": "2027-01-14T02:00:00.000Z",
    "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
+   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
    "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
-   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
+   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
   },
   {
    "id": "eventbrite:2003306249921",
@@ -289,17 +235,17 @@
    "free": false
   },
   {
-   "id": "eventbrite:2003306354233",
+   "id": "eventbrite:2003306327152",
    "source": "eventbrite",
-   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
+   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
    "start": "2027-01-14T02:00:00.000Z",
    "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
+   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
    "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
-   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
+   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
   },
   {
    "id": "luma:evt-v22AaSZCgHLVEqW",
@@ -343,19 +289,6 @@
    "description": "HUSTLE San Diego Entrepreneur Networking Event"
   },
   {
-   "id": "eventbrite:2005172045566",
-   "source": "eventbrite",
-   "title": "Info Session | Design Lab x STAC Micromobility Design-a-thon",
-   "start": "2027-01-15T01:30:00.000Z",
-   "end": "2027-01-15T03:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/info-session-design-lab-x-stac-micromobility-design-a-thon-tickets-2005172045566",
-   "venue": "Design and Innovation Building, 9510 Innovation Lane",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198429091%2F225714044203%2F1%2Foriginal.20261121-010015?auto=format%2Ccompress&q=75&sharp=10&s=4128d4ddbc30ac337dc32e088156e765",
-   "description": "Learn about our 3-day micromobility Design-a-thon, meet the organizers, and get your questions answered. All majors welcome."
-  },
-  {
    "id": "luma:evt-q6RPoz5tg66CUhb",
    "source": "luma",
    "title": "Asymmetric San Diego: AI Leaders and Experts",
@@ -368,6 +301,19 @@
    "image": "https://images.lumacdn.com/api-uploads/cm/9b2bb8a8-e26f-42e6-bfd4-2aa9b4d9c40f.png",
    "description": "AI events",
    "free": true
+  },
+  {
+   "id": "eventbrite:2005172045566",
+   "source": "eventbrite",
+   "title": "Info Session | Design Lab x STAC Micromobility Design-a-thon",
+   "start": "2027-01-15T01:30:00.000Z",
+   "end": "2027-01-15T03:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/info-session-design-lab-x-stac-micromobility-design-a-thon-tickets-2005172045566",
+   "venue": "Design and Innovation Building, 9510 Innovation Lane",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198429091%2F225714044203%2F1%2Foriginal.20261121-010015?auto=format%2Ccompress&q=75&sharp=10&s=4128d4ddbc30ac337dc32e088156e765",
+   "description": "Learn about our 3-day micromobility Design-a-thon, meet the organizers, and get your questions answered. All majors welcome."
   },
   {
    "id": "luma:evt-PyxfVl00eHrG7wQ",
