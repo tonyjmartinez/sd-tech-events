@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:36:19.154678Z",
+ "updated": "2026-12-18T12:59:13.284810Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
@@ -194,17 +194,17 @@
    "free": true
   },
   {
-   "id": "eventbrite:2003306354233",
+   "id": "eventbrite:2003306327152",
    "source": "eventbrite",
-   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
+   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
    "start": "2027-01-14T02:00:00.000Z",
    "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
+   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
    "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
-   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
+   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
   },
   {
    "id": "eventbrite:2003306249921",
@@ -235,17 +235,30 @@
    "free": false
   },
   {
-   "id": "eventbrite:2003306327152",
+   "id": "eventbrite:2003306354233",
    "source": "eventbrite",
-   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
+   "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
    "start": "2027-01-14T02:00:00.000Z",
    "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
+   "url": "https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-san-diego-tickets-2003306354233",
    "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
-   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921071763%2F2244249934723%2F1%2Foriginal.20241220-173313?auto=format%2Ccompress&q=75&sharp=10&s=188d950237b6277306da3cb2bcdd7da8",
+   "description": "Strive welcomes you to 'Engineering and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+."
+  },
+  {
+   "id": "eventbrite:2000364213210",
+   "source": "eventbrite",
+   "title": "HUSTLE San Diego Entrepreneur Networking Event",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T04:00:00.000Z",
+   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
+   "description": "HUSTLE San Diego Entrepreneur Networking Event"
   },
   {
    "id": "luma:evt-v22AaSZCgHLVEqW",
@@ -276,17 +289,17 @@
    "free": true
   },
   {
-   "id": "eventbrite:2000364213210",
+   "id": "eventbrite:2005172045566",
    "source": "eventbrite",
-   "title": "HUSTLE San Diego Entrepreneur Networking Event",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T04:00:00.000Z",
-   "url": "https://www.eventbrite.co.uk/e/hustle-san-diego-entrepreneur-networking-event-tickets-2000364213210",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue, San Diego, CA, 92101",
+   "title": "Info Session | Design Lab x STAC Micromobility Design-a-thon",
+   "start": "2027-01-15T01:30:00.000Z",
+   "end": "2027-01-15T03:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/info-session-design-lab-x-stac-micromobility-design-a-thon-tickets-2005172045566",
+   "venue": "Design and Innovation Building, 9510 Innovation Lane",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193485261%2F138789452760%2F1%2Foriginal.20260914-200716?auto=format%2Ccompress&q=75&sharp=10&s=85b091277d2ffc9cdb852b74a8971df0",
-   "description": "HUSTLE San Diego Entrepreneur Networking Event"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198429091%2F225714044203%2F1%2Foriginal.20261121-010015?auto=format%2Ccompress&q=75&sharp=10&s=4128d4ddbc30ac337dc32e088156e765",
+   "description": "Learn about our 3-day micromobility Design-a-thon, meet the organizers, and get your questions answered. All majors welcome."
   },
   {
    "id": "luma:evt-q6RPoz5tg66CUhb",
@@ -301,19 +314,6 @@
    "image": "https://images.lumacdn.com/api-uploads/cm/9b2bb8a8-e26f-42e6-bfd4-2aa9b4d9c40f.png",
    "description": "AI events",
    "free": true
-  },
-  {
-   "id": "eventbrite:2005172045566",
-   "source": "eventbrite",
-   "title": "Info Session | Design Lab x STAC Micromobility Design-a-thon",
-   "start": "2027-01-15T01:30:00.000Z",
-   "end": "2027-01-15T03:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/info-session-design-lab-x-stac-micromobility-design-a-thon-tickets-2005172045566",
-   "venue": "Design and Innovation Building, 9510 Innovation Lane",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198429091%2F225714044203%2F1%2Foriginal.20261121-010015?auto=format%2Ccompress&q=75&sharp=10&s=4128d4ddbc30ac337dc32e088156e765",
-   "description": "Learn about our 3-day micromobility Design-a-thon, meet the organizers, and get your questions answered. All majors welcome."
   },
   {
    "id": "luma:evt-PyxfVl00eHrG7wQ",
