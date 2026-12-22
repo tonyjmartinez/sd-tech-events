@@ -1,11 +1,24 @@
 {
- "updated": "2026-12-22T00:47:53.552984Z",
+ "updated": "2026-12-22T14:20:15.834784Z",
  "sources": {
   "meetup": 0,
-  "eventbrite": 0,
-  "luma": 14
+  "eventbrite": 61,
+  "luma": 15
  },
  "events": [
+  {
+   "id": "eventbrite:1992322325708",
+   "source": "eventbrite",
+   "title": "\"STARTUP-INVESTOR PITCH LUNCH\" -  FUNDRAISING PROGRAM IN SILICON VALLEY",
+   "start": "2026-12-22T18:00:00.000Z",
+   "end": "2026-12-23T02:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/startup-investor-pitch-lunch-fundraising-program-in-silicon-valley-tickets-1992322325708",
+   "venue": "San Diego Convention Center, 111 Harbor Drive",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186839766%2F2986344604542%2F1%2Foriginal.20260613-212116?auto=format%2Ccompress&q=75&sharp=10&s=c8e2d57300a912061022f2074853bd44",
+   "description": "Customized Online Fundraising and Go-To-Market Program for Global Startups"
+  },
   {
    "id": "meetup:317471060",
    "source": "meetup",
@@ -18,6 +31,19 @@
    "image": "https://secure.meetupstatic.com/photos/event/1/3/a/9/highres_537125033.jpeg",
    "description": "AI makes coding instant. Who makes it reliable?\n\nEveryone is leveraging AI to build software, but shipping a true, rapidly evolving commercial product requires absolute trust.\n\nJoin Testing AI Generated Code, a community of over 1,300+ software engineers cutting through the generative AI hype.\n\nHosted by Vesh Thakker (Founder of 50 Ants and ex-Raytheon aerospace systems engineer), we meet regularly to explore automated agentic testing, black-box verification, and how to defend your production pipelines against AI-generated regressions across security, performance, and functionality.",
    "free": true
+  },
+  {
+   "id": "eventbrite:1985762086857",
+   "source": "eventbrite",
+   "title": "AI SAFETY LAB - SILICON VALLEY",
+   "start": "2026-12-22T20:00:00.000Z",
+   "end": "2026-12-22T22:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/ai-safety-lab-silicon-valley-tickets-1985762086857",
+   "venue": "San Diego Convention Center, 111 Harbor Drive",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180501610%2F29817277049%2F1%2Foriginal.20260323-194051?auto=format%2Ccompress&q=75&sharp=10&s=1fdce130540abd7ea02ce3db56b28230",
+   "description": "Learn How to Use AI Safely and Stay in Control"
   },
   {
    "id": "eventbrite:2005644398386",
@@ -46,19 +72,6 @@
    "description": "FlowAI Prompt Engineering is an in-person event where you’ll learn to craft better AI prompts and share ideas with fellow creators."
   },
   {
-   "id": "eventbrite:2005034728848",
-   "source": "eventbrite",
-   "title": "The Buzz Hive: Set Up Your Marketing with AI",
-   "start": "2027-01-05T22:00:00.000Z",
-   "end": "2027-01-06T01:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/the-buzz-hive-set-up-your-marketing-with-ai-tickets-2005034728848",
-   "venue": "University Club San Diego, 750 B Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198566824%2F3000934980213%2F1%2Foriginal.20261123-215455?auto=format%2Ccompress&q=75&sharp=10&s=3137c35fc2ac1b392a61fd94569ecc26",
-   "description": "Bring your laptop! Set up your marketing with AI and get into Frictionless. Hands-on coworking for San Diego business owners."
-  },
-  {
    "id": "eventbrite:2006225977906",
    "source": "eventbrite",
    "title": "Test our space and meet the neighbors!",
@@ -83,32 +96,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199223971%2F3022210694953%2F1%2Foriginal.20261204-212519?auto=format%2Ccompress&q=75&sharp=10&s=bfc117ecc3e460c014f3c088c62a19b0",
    "description": "Arima's annual PAG happy hour is back and now hosted by Active Motif. Join us for great food, drinks, and conversation after day 2!"
-  },
-  {
-   "id": "eventbrite:2004949872039",
-   "source": "eventbrite",
-   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
-   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
-   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
-  },
-  {
-   "id": "eventbrite:2005028572434",
-   "source": "eventbrite",
-   "title": "Pharma & Life Sciences Industry Networking & Pitch Event San Diego",
-   "start": "2027-01-12T03:00:00.000Z",
-   "end": "2027-01-12T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/pharma-life-sciences-industry-networking-pitch-event-san-diego-tickets-2005028572434",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198238103%2F2108009601763%2F1%2Foriginal.20261118-131420?auto=format%2Ccompress&q=75&sharp=10&s=fd10e2f1e3719b866df2d258bedc7db3",
-   "description": "Expand your professional network within the pharmaceutical and life sciences industries."
   },
   {
    "id": "eventbrite:2004946585208",
@@ -148,6 +135,19 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195869542%2F2977316171831%2F1%2Foriginal.20261015-145004?auto=format%2Ccompress&q=75&sharp=10&s=728037bef0a695e35c2ec18ed434cff1",
    "description": "Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  },
+  {
+   "id": "eventbrite:2004949872039",
+   "source": "eventbrite",
+   "title": "San Diego Biotechnology Industry Networking and Pitch Event",
+   "start": "2027-01-12T03:00:00.000Z",
+   "end": "2027-01-12T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-biotechnology-industry-networking-and-pitch-event-tickets-2004949872039",
+   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198154189%2F2682446774211%2F1%2Foriginal.20261117-123311?auto=format%2Ccompress&q=75&sharp=10&s=7d7fbb60ae64e4988332f96244b43417",
+   "description": "Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
   },
   {
    "id": "luma:evt-jcOSGLXu3MUqFPF",
@@ -204,47 +204,6 @@
    "description": "Connecting Communities. Advancing Mobility. Creating Opportunities."
   },
   {
-   "id": "luma:evt-SNrJND5nw1czN88",
-   "source": "luma",
-   "title": "Founders Live San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T05:00:00.000Z",
-   "url": "https://luma.com/founderslive-san-diego-2027-01",
-   "organizer": "Founders Live",
-   "venue": "WestPac® Wealth Partners (San Diego), 5280 Carroll Canyon Rd Ste 300, San Diego, CA 92121, USA",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/bf/cde4ebaf-9b22-40f1-b4f3-7c18e8d89262.png",
-   "description": "The global ecosystem for early-stage founders.",
-   "free": false
-  },
-  {
-   "id": "eventbrite:2003306327152",
-   "source": "eventbrite",
-   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
-   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
-  },
-  {
-   "id": "eventbrite:2003306249921",
-   "source": "eventbrite",
-   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
-   "start": "2027-01-14T02:00:00.000Z",
-   "end": "2027-01-14T04:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
-   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
-   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
-  },
-  {
    "id": "eventbrite:2003306354233",
    "source": "eventbrite",
    "title": "Engineering and Business Networking | Elevating Your Potential - San Diego",
@@ -271,17 +230,44 @@
    "description": "Prof Daniela Tropea will be sharing information from the School of Medicine along with an exciting new Summer Program available for Juniors"
   },
   {
-   "id": "luma:evt-v22AaSZCgHLVEqW",
-   "source": "luma",
-   "title": "Authors Night | Live",
-   "start": "2027-01-15T01:00:00.000Z",
-   "end": "2027-01-15T03:00:00.000Z",
-   "url": "https://luma.com/jv96ryhh",
-   "organizer": "Athena",
-   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
+   "id": "eventbrite:2003306249921",
+   "source": "eventbrite",
+   "title": "Tech and Business Networking | Elevating Your Potential - San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T04:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-san-diego-tickets-2003306249921",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921016023%2F2244249934723%2F1%2Foriginal.20241220-160756?auto=format%2Ccompress&q=75&sharp=10&s=c7c90fd98cfb376ea198baa56ddb4ed6",
+   "description": "Strive welcomes you to 'Tech and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets."
+  },
+  {
+   "id": "eventbrite:2003306327152",
+   "source": "eventbrite",
+   "title": "Blockchain and Business Networking | Elevating Your Potential - San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T04:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/blockchain-and-business-networking-elevating-your-potential-san-diego-tickets-2003306327152",
+   "venue": "GARAGE Kitchen + Bar, 655 Fourth Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F921025213%2F2244249934723%2F1%2Foriginal.20241220-162042?auto=format%2Ccompress&q=75&sharp=10&s=da87db5f14dd134f29c996c6d7b16809",
+   "description": "Strive welcomes you to 'Blockchain and Business Networking', an event for tenured and newcomers at Garage Bar! Event is 21+. Limited Tickets"
+  },
+  {
+   "id": "luma:evt-SNrJND5nw1czN88",
+   "source": "luma",
+   "title": "Founders Live San Diego",
+   "start": "2027-01-14T02:00:00.000Z",
+   "end": "2027-01-14T05:00:00.000Z",
+   "url": "https://luma.com/founderslive-san-diego-2027-01",
+   "organizer": "Founders Live",
+   "venue": "WestPac® Wealth Partners (San Diego), 5280 Carroll Canyon Rd Ste 300, San Diego, CA 92121, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/bf/cde4ebaf-9b22-40f1-b4f3-7c18e8d89262.png",
+   "description": "The global ecosystem for early-stage founders.",
    "free": false
   },
   {
@@ -297,6 +283,20 @@
    "image": "https://images.lumacdn.com/uploads/x9/47d61dc5-1a23-4c06-88e5-76d9ca5bbf4f.png",
    "description": "Intuit is committed to open source. We maintain and contribute to many tools and actively participate in communities including CNCF, Istio, GraphQL, Web, and Mobile ecosystems. Let's meetup, devs!",
    "free": true
+  },
+  {
+   "id": "luma:evt-v22AaSZCgHLVEqW",
+   "source": "luma",
+   "title": "Authors Night | Live",
+   "start": "2027-01-15T01:00:00.000Z",
+   "end": "2027-01-15T03:00:00.000Z",
+   "url": "https://luma.com/jv96ryhh",
+   "organizer": "Athena",
+   "venue": "4727 Executive Dr, San Diego, CA 92121, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/dq/5e7a3952-00f5-4dc4-876c-46b977747ea7.png",
+   "free": false
   },
   {
    "id": "luma:evt-q6RPoz5tg66CUhb",
@@ -367,6 +367,19 @@
    "description": "Meet Established Professionals In Tech & Finance!"
   },
   {
+   "id": "eventbrite:2007571144335",
+   "source": "eventbrite",
+   "title": "Cryptography Workshop",
+   "start": "2027-01-16T22:00:00.000Z",
+   "end": "2027-01-17T00:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/cryptography-workshop-tickets-2007571144335",
+   "venue": "City Heights/Weingart Library, 3795 Fairmount Ave",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F645056759%2F146958534832%2F1%2Foriginal.20231120-143726?auto=format%2Ccompress&q=75&sharp=10&s=fa1326643d321170f1fec4cfd0ef334f",
+   "description": "Join us for a fun afternoon filled with hands on activities, snacks, and cute prizes!"
+  },
+  {
    "id": "eventbrite:2005652447461",
    "source": "eventbrite",
    "title": "Suds & Science —El Nino and Other Forces Shaping our Seascape",
@@ -393,32 +406,6 @@
    "description": "Connect with ambitious startup founders, entrepreneurs, innovators, investors and business professionals!"
   },
   {
-   "id": "eventbrite:2003768065223",
-   "source": "eventbrite",
-   "title": "San Diego Startups, Investors, Professionals: Pitch & Networking Event",
-   "start": "2027-01-20T03:00:00.000Z",
-   "end": "2027-01-20T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-startups-investors-professionals-pitch-networking-event-tickets-2003768065223",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196355548%2F2682446774211%2F1%2Foriginal.20261022-115145?auto=format%2Ccompress&q=75&sharp=10&s=e5e0c07ef28ed1d6c52473a1cda1eb7f",
-   "description": "Connect with startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
-  },
-  {
-   "id": "eventbrite:2005639849781",
-   "source": "eventbrite",
-   "title": "StartUps, Founders,  Investors, Talent Networking & Pitch San Diego",
-   "start": "2027-01-20T03:00:00.000Z",
-   "end": "2027-01-20T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/startups-founders-investors-talent-networking-pitch-san-diego-tickets-2005639849781",
-   "venue": "675 W Beech St, Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196356746%2F2108009601763%2F1%2Foriginal.20261022-121745?auto=format%2Ccompress&q=75&sharp=10&s=aafe385f84db017e29e62977e1533c41",
-   "description": "Join us for an evening of business-focused networking, bringing together entrepreneurs, startup founders, investors, and professionals."
-  },
-  {
    "id": "eventbrite:2005506042560",
    "source": "eventbrite",
    "title": "San Diego Business, Startups & Innovation Networking Night",
@@ -430,6 +417,19 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783077%2F2682446774211%2F1%2Foriginal.20261127-125526?auto=format%2Ccompress&q=75&sharp=10&s=6ff3ced8ca87d80b21fb12502baafd57",
    "description": "New connections. Fresh ideas. Endless business possibilities."
+  },
+  {
+   "id": "eventbrite:2003768065223",
+   "source": "eventbrite",
+   "title": "San Diego Startups, Investors, Professionals: Pitch & Networking Event",
+   "start": "2027-01-20T03:00:00.000Z",
+   "end": "2027-01-20T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-startups-investors-professionals-pitch-networking-event-tickets-2003768065223",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196355548%2F2682446774211%2F1%2Foriginal.20261022-115145?auto=format%2Ccompress&q=75&sharp=10&s=e5e0c07ef28ed1d6c52473a1cda1eb7f",
+   "description": "Connect with startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
   },
   {
    "id": "eventbrite:2005919329713",
@@ -501,19 +501,6 @@
    "free": true
   },
   {
-   "id": "eventbrite:2005768231775",
-   "source": "eventbrite",
-   "title": "San Diego Healthcare, Technology & Business Networking Event",
-   "start": "2027-01-26T03:00:00.000Z",
-   "end": "2027-01-26T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-healthcare-technology-business-networking-event-tickets-2005768231775",
-   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061779%2F2682446774211%2F1%2Foriginal.20261202-142838?auto=format%2Ccompress&q=75&sharp=10&s=9c1ff141ba05e4e0e60c761cac3af0ec",
-   "description": "Connecting healthcare expertise, technological innovation and entrepreneurial ambition."
-  },
-  {
    "id": "eventbrite:2005778548633",
    "source": "eventbrite",
    "title": "Healthcare Industry Networking & Pitch Event San Diego",
@@ -525,19 +512,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199074609%2F2108009601763%2F1%2Foriginal.20261202-173722?auto=format%2Ccompress&q=75&sharp=10&s=6b0cce4b6349d3150e9eb1e7ab33e03a",
    "description": "Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
-  },
-  {
-   "id": "eventbrite:2005772571756",
-   "source": "eventbrite",
-   "title": "San Diego HealthTech, MedTech Networking & Pitch Event",
-   "start": "2027-01-26T03:00:00.000Z",
-   "end": "2027-01-26T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-healthtech-medtech-networking-pitch-event-tickets-2005772571756",
-   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198689417%2F2977316171831%2F1%2Foriginal.20261125-161607?auto=format%2Ccompress&q=75&sharp=10&s=f1e76718f2072ac7d54c4dad1d8dba70",
-   "description": "Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals shaping the future of h"
   },
   {
    "id": "eventbrite:2003831098758",
@@ -553,17 +527,30 @@
    "description": "SF MedTech Connect: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
   },
   {
-   "id": "eventbrite:2006022410029",
+   "id": "eventbrite:2005772571756",
    "source": "eventbrite",
-   "title": "San Diego Holistic Health, Wellness, Beauty, Fitness Networking & Pitch Event",
-   "start": "2027-01-27T03:00:00.000Z",
-   "end": "2027-01-27T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-holistic-health-wellness-beauty-fitness-networking-pitch-event-tickets-2006022410029",
-   "venue": "Sycamore Den, 3391 Adams Avenue",
+   "title": "San Diego HealthTech, MedTech Networking & Pitch Event",
+   "start": "2027-01-26T03:00:00.000Z",
+   "end": "2027-01-26T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-healthtech-medtech-networking-pitch-event-tickets-2005772571756",
+   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196868347%2F2682446774211%2F1%2Foriginal.20261029-164830?auto=format%2Ccompress&q=75&sharp=10&s=d28c0687fdd9e6db99b35c6bdd745053",
-   "description": "Connect with founders, investors & experts in Wellness, Health, Beauty, Fitness for live pitches and meaningful networking."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198689417%2F2977316171831%2F1%2Foriginal.20261125-161607?auto=format%2Ccompress&q=75&sharp=10&s=f1e76718f2072ac7d54c4dad1d8dba70",
+   "description": "Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals shaping the future of h"
+  },
+  {
+   "id": "eventbrite:2005768231775",
+   "source": "eventbrite",
+   "title": "San Diego Healthcare, Technology & Business Networking Event",
+   "start": "2027-01-26T03:00:00.000Z",
+   "end": "2027-01-26T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-healthcare-technology-business-networking-event-tickets-2005768231775",
+   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061779%2F2682446774211%2F1%2Foriginal.20261202-142838?auto=format%2Ccompress&q=75&sharp=10&s=9c1ff141ba05e4e0e60c761cac3af0ec",
+   "description": "Connecting healthcare expertise, technological innovation and entrepreneurial ambition."
   },
   {
    "id": "eventbrite:2005156035680",
@@ -592,6 +579,20 @@
    "description": "Having a great product idea is not enough!"
   },
   {
+   "id": "luma:evt-oxTeVw2NJyAoKOy",
+   "source": "luma",
+   "title": "L&L San Diego, CA",
+   "start": "2027-01-28T19:30:00.000Z",
+   "end": "2027-01-28T22:30:00.000Z",
+   "url": "https://luma.com/lx7eu52t",
+   "organizer": "Right Key Mortgage",
+   "venue": "New Venture Escrow, 3638 Camino Del Rio N Unit 300, San Diego, CA 92108, USA",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://images.lumacdn.com/gallery-images/x1/17c774c7-7a35-4bb7-8e46-faa352d60e04.png",
+   "free": true
+  },
+  {
    "id": "luma:evt-rUs90XzHxsWZJ2n",
    "source": "luma",
    "title": "UC San Diego Physical AI Workshop and Meetup",
@@ -605,19 +606,6 @@
    "image": "https://images.lumacdn.com/api-uploads/ti/dd6e53cc-3007-48aa-8909-5082d012fe01.png",
    "description": "Free, hands-on workshops and meetups from Voxel51 for engineers building visual and physical AI. Computer vision, robotics, and multimodal data, in cities worldwide and online.",
    "free": true
-  },
-  {
-   "id": "eventbrite:2004304362302",
-   "source": "eventbrite",
-   "title": "Jan 28 - UC San Diego Physical AI Workshop and Meetup",
-   "start": "2027-01-29T01:30:00.000Z",
-   "end": "2027-01-29T04:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/jan-28-uc-san-diego-physical-ai-workshop-and-meetup-tickets-2004304362302",
-   "venue": "UC San Diego, Price Center Forum (4th Floor), 9500 Gilman Drive",
-   "city": "La Jolla",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199030236%2F2963707473131%2F1%2Foriginal.20261202-004601?auto=format%2Ccompress&q=75&sharp=10&s=cf3f582190dbbf414389abedd0987e0b",
-   "description": "Agenda \n\n• Hosts — Harpreet Sahota at Voxel51\n• Featured Speaker — Nikolay Atanasov at UC San Diego"
   },
   {
    "id": "luma:evt-31mPxA5oHqStFZa",
@@ -648,17 +636,17 @@
    "description": "AI & Machine Learning Networking Night: Connecting Startups, Investors, Service Providers and Professionals."
   },
   {
-   "id": "eventbrite:2004164461856",
+   "id": "eventbrite:2006119548573",
    "source": "eventbrite",
-   "title": "San Diego AI & Tech Startups, Investors, Innovators Networking Mixer",
+   "title": "San Diego Tech, AI & Digital Innovation Networking Event",
    "start": "2027-02-02T03:00:00.000Z",
    "end": "2027-02-02T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164461856",
-   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
+   "url": "https://www.eventbrite.com/e/san-diego-tech-ai-digital-innovation-networking-event-tickets-2006119548573",
+   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196983484%2F2682446774211%2F1%2Foriginal.20261031-124848?auto=format%2Ccompress&q=75&sharp=10&s=63539c34cb030dae2ae0a6f21298dcd7",
-   "description": "Discover cutting-edge AI & ML startups, pitch your ideas, and network with investors, founders, and tech innovators."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199407877%2F2682446774211%2F1%2Foriginal.20261208-135545?auto=format%2Ccompress&q=75&sharp=10&s=66246944b6b90387379be51cce469e45",
+   "description": "Connecting founders, technology innovators, investors and ambitious talent shaping the digital economy."
   },
   {
    "id": "eventbrite:2004165594243",
@@ -674,19 +662,6 @@
    "description": "Connect with AI enthusiasts, technology professionals, startup founders, and business leaders driving the digital world forward!"
   },
   {
-   "id": "eventbrite:2006119548573",
-   "source": "eventbrite",
-   "title": "San Diego Tech, AI & Digital Innovation Networking Event",
-   "start": "2027-02-02T03:00:00.000Z",
-   "end": "2027-02-02T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-tech-ai-digital-innovation-networking-event-tickets-2006119548573",
-   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199407877%2F2682446774211%2F1%2Foriginal.20261208-135545?auto=format%2Ccompress&q=75&sharp=10&s=66246944b6b90387379be51cce469e45",
-   "description": "Connecting founders, technology innovators, investors and ambitious talent shaping the digital economy."
-  },
-  {
    "id": "eventbrite:2006374993616",
    "source": "eventbrite",
    "title": "AI, Emerging Technologies & Business Innovation Networking San Diego",
@@ -698,6 +673,45 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199551163%2F2108009601763%2F1%2Foriginal.20261210-140912?auto=format%2Ccompress&q=75&sharp=10&s=e343dbd0b89089d3b0b6d54f0875e1c5",
    "description": "Connecting industry professionals, entrepreneurs, investors and business leaders at the forefront of technological transformation."
+  },
+  {
+   "id": "eventbrite:2004164461856",
+   "source": "eventbrite",
+   "title": "San Diego AI & Tech Startups, Investors, Innovators Networking Mixer",
+   "start": "2027-02-02T03:00:00.000Z",
+   "end": "2027-02-02T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164461856",
+   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196983484%2F2682446774211%2F1%2Foriginal.20261031-124848?auto=format%2Ccompress&q=75&sharp=10&s=63539c34cb030dae2ae0a6f21298dcd7",
+   "description": "Discover cutting-edge AI & ML startups, pitch your ideas, and network with investors, founders, and tech innovators."
+  },
+  {
+   "id": "eventbrite:2006382096862",
+   "source": "eventbrite",
+   "title": "San Diego Women in Business & Tech Networking Event",
+   "start": "2027-02-03T03:00:00.000Z",
+   "end": "2027-02-03T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-women-in-business-tech-networking-event-tickets-2006382096862",
+   "venue": "counterpoint, 830 25th Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195510569%2F2977316171831%2F1%2Foriginal.20261010-144400?auto=format%2Ccompress&q=75&sharp=10&s=00d77becbcc7cef074f4a5ae27a1c99f",
+   "description": "Connect, Collaborate & Grow with Inspiring Women in Business, Tech & Entrepreneurship!"
+  },
+  {
+   "id": "eventbrite:2006616323440",
+   "source": "eventbrite",
+   "title": "San Diego Women in Tech: Founders & Professionals Networking Night",
+   "start": "2027-02-03T03:00:00.000Z",
+   "end": "2027-02-03T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-women-in-tech-founders-professionals-networking-night-tickets-2006616323440",
+   "venue": "830 25th St, Counterpoint, 830 25th Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195370375%2F2682446774211%2F1%2Foriginal.20261008-143732?auto=format%2Ccompress&q=75&sharp=10&s=a1dc0844b8cb6da5bb0e38931d353b67",
+   "description": "Connect with women in tech, startups, and innovation. Network, share ideas, and build meaningful professional relationships."
   },
   {
    "id": "eventbrite:2006616860045",
@@ -724,32 +738,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198789143%2F2108009601763%2F1%2Foriginal.20261127-152147?auto=format%2Ccompress&q=75&sharp=10&s=30f72af1a4052d7357ec39ad0e0a61d4",
    "description": "Connect with inspiring women in artificial intelligence, technology, startups and digital innovation!"
-  },
-  {
-   "id": "eventbrite:2006616323440",
-   "source": "eventbrite",
-   "title": "San Diego Women in Tech: Founders & Professionals Networking Night",
-   "start": "2027-02-03T03:00:00.000Z",
-   "end": "2027-02-03T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-women-in-tech-founders-professionals-networking-night-tickets-2006616323440",
-   "venue": "830 25th St, Counterpoint, 830 25th Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195370375%2F2682446774211%2F1%2Foriginal.20261008-143732?auto=format%2Ccompress&q=75&sharp=10&s=a1dc0844b8cb6da5bb0e38931d353b67",
-   "description": "Connect with women in tech, startups, and innovation. Network, share ideas, and build meaningful professional relationships."
-  },
-  {
-   "id": "eventbrite:2006382096862",
-   "source": "eventbrite",
-   "title": "San Diego Women in Business & Tech Networking Event",
-   "start": "2027-02-03T03:00:00.000Z",
-   "end": "2027-02-03T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-women-in-business-tech-networking-event-tickets-2006382096862",
-   "venue": "counterpoint, 830 25th Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195510569%2F2977316171831%2F1%2Foriginal.20261010-144400?auto=format%2Ccompress&q=75&sharp=10&s=00d77becbcc7cef074f4a5ae27a1c99f",
-   "description": "Connect, Collaborate & Grow with Inspiring Women in Business, Tech & Entrepreneurship!"
   },
   {
    "id": "luma:evt-5ManNUVQxVBE45e",
@@ -779,19 +767,6 @@
    "description": "Every fundable startup begins with a clear, urgent problem worth solving."
   },
   {
-   "id": "eventbrite:2006643599022",
-   "source": "eventbrite",
-   "title": "Tech Startups, Investors, Professionals Pitch & Networking San Diego",
-   "start": "2027-02-09T03:00:00.000Z",
-   "end": "2027-02-09T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-san-diego-tickets-2006643599022",
-   "venue": "Sycamore Den, 3391 Adams Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440966%2F2108009601763%2F1%2Foriginal.20261009-113210?auto=format%2Ccompress&q=75&sharp=10&s=cf9074352aa7fbeb94a486c2b5e03b01",
-   "description": "Join us at San DiegoTech Connect for a night of networking with fellow startups, entrepreneurs, and professionals in the tech industry!"
-  },
-  {
    "id": "eventbrite:2006640511788",
    "source": "eventbrite",
    "title": "San Diego Tech Startups Networking & Elevator Pitches Event",
@@ -818,17 +793,17 @@
    "description": "Where bold ideas, emerging technologies and ambitious people come together."
   },
   {
-   "id": "eventbrite:2006648456551",
+   "id": "eventbrite:2006643599022",
    "source": "eventbrite",
-   "title": "San Diego Tech Startups, Investors, Experts Networking & Pitch Event",
+   "title": "Tech Startups, Investors, Professionals Pitch & Networking San Diego",
    "start": "2027-02-09T03:00:00.000Z",
    "end": "2027-02-09T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-investors-experts-networking-pitch-event-tickets-2006648456551",
-   "venue": "3391 Adams Ave, Sycamore Den, 3391 Adams Avenue",
+   "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-san-diego-tickets-2006643599022",
+   "venue": "Sycamore Den, 3391 Adams Avenue",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440126%2F2682446774211%2F1%2Foriginal.20261009-111403?auto=format%2Ccompress&q=75&sharp=10&s=183d2b72ddd1c9c9f3719ac7d74f30b3",
-   "description": "Connect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440966%2F2108009601763%2F1%2Foriginal.20261009-113210?auto=format%2Ccompress&q=75&sharp=10&s=cf9074352aa7fbeb94a486c2b5e03b01",
+   "description": "Join us at San DiegoTech Connect for a night of networking with fellow startups, entrepreneurs, and professionals in the tech industry!"
   },
   {
    "id": "eventbrite:2006645608031",
@@ -842,6 +817,19 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198791856%2F2108009601763%2F1%2Foriginal.20261127-161724?auto=format%2Ccompress&q=75&sharp=10&s=76b3c5bc6597e734bd7f360a6740ffc9",
    "description": "Building something exciting? Looking for the right people to help take it further?"
+  },
+  {
+   "id": "eventbrite:2006648456551",
+   "source": "eventbrite",
+   "title": "San Diego Tech Startups, Investors, Experts Networking & Pitch Event",
+   "start": "2027-02-09T03:00:00.000Z",
+   "end": "2027-02-09T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-investors-experts-networking-pitch-event-tickets-2006648456551",
+   "venue": "3391 Adams Ave, Sycamore Den, 3391 Adams Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440126%2F2682446774211%2F1%2Foriginal.20261009-111403?auto=format%2Ccompress&q=75&sharp=10&s=183d2b72ddd1c9c9f3719ac7d74f30b3",
+   "description": "Connect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
   },
   {
    "id": "eventbrite:2007250198377",
@@ -894,6 +882,19 @@
    "online": false,
    "image": "https://images.lumacdn.com/uploads/84/c6d77799-98ff-4c69-8e86-7bea55a29c24.jpg",
    "free": true
+  },
+  {
+   "id": "eventbrite:2002006685890",
+   "source": "eventbrite",
+   "title": "2027 San Diego Engineers Week Awards Banquet",
+   "start": "2027-02-27T01:30:00.000Z",
+   "end": "2027-02-27T05:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/2027-san-diego-engineers-week-awards-banquet-tickets-2002006685890",
+   "venue": "Crowne Plaza San Diego - Mission Valley, 2270 Hotel Circle North",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194070932%2F267832753699%2F1%2Foriginal.20260922-032427?auto=format%2Ccompress&q=75&sharp=10&s=88c6f889cd0e148826d72d043a865cc8",
+   "description": "Join us for an epic night at the San Diego Engineers Week Awards Banquet, celebrating the achievements of our local engineering heroes!"
   },
   {
    "id": "luma:evt-pYvRTBcftyHnGGK",
