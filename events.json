@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:49:29.661824Z",
+ "updated": "2026-12-26T06:11:26.612967Z",
  "sources": {
   "meetup": 0,
   "eventbrite": 0,
@@ -367,6 +367,19 @@
    "description": "El Niño is not the only source of shifting seascapes, but it is a powerful one. Let's explore how our ocean has changed and why."
   },
   {
+   "id": "eventbrite:2003768065223",
+   "source": "eventbrite",
+   "title": "San Diego Startups, Investors, Professionals: Pitch & Networking Event",
+   "start": "2027-01-20T03:00:00.000Z",
+   "end": "2027-01-20T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-startups-investors-professionals-pitch-networking-event-tickets-2003768065223",
+   "venue": "Craft & Commerce, 675 West Beech Street",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196355548%2F2682446774211%2F1%2Foriginal.20261022-115145?auto=format%2Ccompress&q=75&sharp=10&s=e5e0c07ef28ed1d6c52473a1cda1eb7f",
+   "description": "Connect with startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
+  },
+  {
    "id": "eventbrite:2003770824476",
    "source": "eventbrite",
    "title": "San Diego Startup Founders, Innovators & Investors Networking Night",
@@ -404,19 +417,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196356746%2F2108009601763%2F1%2Foriginal.20261022-121745?auto=format%2Ccompress&q=75&sharp=10&s=aafe385f84db017e29e62977e1533c41",
    "description": "Join us for an evening of business-focused networking, bringing together entrepreneurs, startup founders, investors, and professionals."
-  },
-  {
-   "id": "eventbrite:2003768065223",
-   "source": "eventbrite",
-   "title": "San Diego Startups, Investors, Professionals: Pitch & Networking Event",
-   "start": "2027-01-20T03:00:00.000Z",
-   "end": "2027-01-20T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-startups-investors-professionals-pitch-networking-event-tickets-2003768065223",
-   "venue": "Craft & Commerce, 675 West Beech Street",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196355548%2F2682446774211%2F1%2Foriginal.20261022-115145?auto=format%2Ccompress&q=75&sharp=10&s=e5e0c07ef28ed1d6c52473a1cda1eb7f",
-   "description": "Connect with startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
   },
   {
    "id": "eventbrite:2005919329713",
@@ -503,6 +503,19 @@
    "free": true
   },
   {
+   "id": "eventbrite:2003831098758",
+   "source": "eventbrite",
+   "title": "HealthTech, AI & Medical Innovation Networking & Pitch Event San Diego",
+   "start": "2027-01-26T03:00:00.000Z",
+   "end": "2027-01-26T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/healthtech-ai-medical-innovation-networking-pitch-event-san-diego-tickets-2003831098758",
+   "venue": "2044 Kettner Blvd, Waterfront Bar & Grill, 2044 Kettner Boulevard",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1139267553%2F2108009601763%2F1%2Foriginal.20250929-205029?auto=format%2Ccompress&q=75&sharp=10&s=10d906149e168ef2db1571d5e82eab3c",
+   "description": "SF MedTech Connect: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
+  },
+  {
    "id": "eventbrite:2005772571756",
    "source": "eventbrite",
    "title": "San Diego HealthTech, MedTech Networking & Pitch Event",
@@ -527,19 +540,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199074609%2F2108009601763%2F1%2Foriginal.20261202-173722?auto=format%2Ccompress&q=75&sharp=10&s=6b0cce4b6349d3150e9eb1e7ab33e03a",
    "description": "Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
-  },
-  {
-   "id": "eventbrite:2003831098758",
-   "source": "eventbrite",
-   "title": "HealthTech, AI & Medical Innovation Networking & Pitch Event San Diego",
-   "start": "2027-01-26T03:00:00.000Z",
-   "end": "2027-01-26T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/healthtech-ai-medical-innovation-networking-pitch-event-san-diego-tickets-2003831098758",
-   "venue": "2044 Kettner Blvd, Waterfront Bar & Grill, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1139267553%2F2108009601763%2F1%2Foriginal.20250929-205029?auto=format%2Ccompress&q=75&sharp=10&s=10d906149e168ef2db1571d5e82eab3c",
-   "description": "SF MedTech Connect: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
   },
   {
    "id": "eventbrite:2005768231775",
@@ -651,30 +651,17 @@
    "free": true
   },
   {
-   "id": "eventbrite:2006119548573",
+   "id": "eventbrite:2006374993616",
    "source": "eventbrite",
-   "title": "San Diego Tech, AI & Digital Innovation Networking Event",
+   "title": "AI, Emerging Technologies & Business Innovation Networking San Diego",
    "start": "2027-02-02T03:00:00.000Z",
    "end": "2027-02-02T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-tech-ai-digital-innovation-networking-event-tickets-2006119548573",
-   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199407877%2F2682446774211%2F1%2Foriginal.20261208-135545?auto=format%2Ccompress&q=75&sharp=10&s=66246944b6b90387379be51cce469e45",
-   "description": "Connecting founders, technology innovators, investors and ambitious talent shaping the digital economy."
-  },
-  {
-   "id": "eventbrite:2004165594243",
-   "source": "eventbrite",
-   "title": "San Diego AI & Tech Industry Professionals Networking Event",
-   "start": "2027-02-02T03:00:00.000Z",
-   "end": "2027-02-02T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-ai-tech-industry-professionals-networking-event-tickets-2004165594243",
+   "url": "https://www.eventbrite.com/e/ai-emerging-technologies-business-innovation-networking-san-diego-tickets-2006374993616",
    "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
    "city": "San Diego",
    "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196985244%2F2977316171831%2F1%2Foriginal.20261031-140031?auto=format%2Ccompress&q=75&sharp=10&s=eafc07c673da840f64d13bce1f075701",
-   "description": "Connect with AI enthusiasts, technology professionals, startup founders, and business leaders driving the digital world forward!"
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199551163%2F2108009601763%2F1%2Foriginal.20261210-140912?auto=format%2Ccompress&q=75&sharp=10&s=e343dbd0b89089d3b0b6d54f0875e1c5",
+   "description": "Connecting industry professionals, entrepreneurs, investors and business leaders at the forefront of technological transformation."
   },
   {
    "id": "eventbrite:2006380613425",
@@ -690,19 +677,6 @@
    "description": "AI & Machine Learning Networking Night: Connecting Startups, Investors, Service Providers and Professionals."
   },
   {
-   "id": "eventbrite:2006374993616",
-   "source": "eventbrite",
-   "title": "AI, Emerging Technologies & Business Innovation Networking San Diego",
-   "start": "2027-02-02T03:00:00.000Z",
-   "end": "2027-02-02T05:30:00.000Z",
-   "url": "https://www.eventbrite.com/e/ai-emerging-technologies-business-innovation-networking-san-diego-tickets-2006374993616",
-   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199551163%2F2108009601763%2F1%2Foriginal.20261210-140912?auto=format%2Ccompress&q=75&sharp=10&s=e343dbd0b89089d3b0b6d54f0875e1c5",
-   "description": "Connecting industry professionals, entrepreneurs, investors and business leaders at the forefront of technological transformation."
-  },
-  {
    "id": "eventbrite:2004164461856",
    "source": "eventbrite",
    "title": "San Diego AI & Tech Startups, Investors, Innovators Networking Mixer",
@@ -714,6 +688,32 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196983484%2F2682446774211%2F1%2Foriginal.20261031-124848?auto=format%2Ccompress&q=75&sharp=10&s=63539c34cb030dae2ae0a6f21298dcd7",
    "description": "Discover cutting-edge AI & ML startups, pitch your ideas, and network with investors, founders, and tech innovators."
+  },
+  {
+   "id": "eventbrite:2004165594243",
+   "source": "eventbrite",
+   "title": "San Diego AI & Tech Industry Professionals Networking Event",
+   "start": "2027-02-02T03:00:00.000Z",
+   "end": "2027-02-02T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-ai-tech-industry-professionals-networking-event-tickets-2004165594243",
+   "venue": "Waterfront Bar & Grill, 2044 Kettner Boulevard",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196985244%2F2977316171831%2F1%2Foriginal.20261031-140031?auto=format%2Ccompress&q=75&sharp=10&s=eafc07c673da840f64d13bce1f075701",
+   "description": "Connect with AI enthusiasts, technology professionals, startup founders, and business leaders driving the digital world forward!"
+  },
+  {
+   "id": "eventbrite:2006119548573",
+   "source": "eventbrite",
+   "title": "San Diego Tech, AI & Digital Innovation Networking Event",
+   "start": "2027-02-02T03:00:00.000Z",
+   "end": "2027-02-02T05:30:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-tech-ai-digital-innovation-networking-event-tickets-2006119548573",
+   "venue": "2044 Kettner Blvd, Waterfront Bar, 2044 Kettner Boulevard",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199407877%2F2682446774211%2F1%2Foriginal.20261208-135545?auto=format%2Ccompress&q=75&sharp=10&s=66246944b6b90387379be51cce469e45",
+   "description": "Connecting founders, technology innovators, investors and ambitious talent shaping the digital economy."
   },
   {
    "id": "eventbrite:2006382096862",
@@ -795,6 +795,32 @@
    "description": "Every fundable startup begins with a clear, urgent problem worth solving."
   },
   {
+   "id": "eventbrite:2006643599022",
+   "source": "eventbrite",
+   "title": "Tech Startups, Investors, Professionals Pitch & Networking San Diego",
+   "start": "2027-02-09T03:00:00.000Z",
+   "end": "2027-02-09T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-san-diego-tickets-2006643599022",
+   "venue": "Sycamore Den, 3391 Adams Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440966%2F2108009601763%2F1%2Foriginal.20261009-113210?auto=format%2Ccompress&q=75&sharp=10&s=cf9074352aa7fbeb94a486c2b5e03b01",
+   "description": "Join us at San DiegoTech Connect for a night of networking with fellow startups, entrepreneurs, and professionals in the tech industry!"
+  },
+  {
+   "id": "eventbrite:2006640511788",
+   "source": "eventbrite",
+   "title": "San Diego Tech Startups Networking & Elevator Pitches Event",
+   "start": "2027-02-09T03:00:00.000Z",
+   "end": "2027-02-09T06:00:00.000Z",
+   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-networking-elevator-pitches-event-tickets-2006640511788",
+   "venue": "Sycamore Den, 3391 Adams Avenue",
+   "city": "San Diego",
+   "online": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198910648%2F2977316171831%2F1%2Foriginal.20261130-133557?auto=format%2Ccompress&q=75&sharp=10&s=4ff3f455c97ee02c96ddc9556fb22dae",
+   "description": "Connect with Tech Founders, Entrepreneurs, Investors & Innovators — Network, Pitch & Discover New Opportunities!"
+  },
+  {
    "id": "eventbrite:2006647743418",
    "source": "eventbrite",
    "title": "San Diego Tech Founders, Startups & Innovators Networking Mixer",
@@ -832,32 +858,6 @@
    "online": false,
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440126%2F2682446774211%2F1%2Foriginal.20261009-111403?auto=format%2Ccompress&q=75&sharp=10&s=183d2b72ddd1c9c9f3719ac7d74f30b3",
    "description": "Connect with tech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
-  },
-  {
-   "id": "eventbrite:2006643599022",
-   "source": "eventbrite",
-   "title": "Tech Startups, Investors, Professionals Pitch & Networking San Diego",
-   "start": "2027-02-09T03:00:00.000Z",
-   "end": "2027-02-09T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/tech-startups-investors-professionals-pitch-networking-san-diego-tickets-2006643599022",
-   "venue": "Sycamore Den, 3391 Adams Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195440966%2F2108009601763%2F1%2Foriginal.20261009-113210?auto=format%2Ccompress&q=75&sharp=10&s=cf9074352aa7fbeb94a486c2b5e03b01",
-   "description": "Join us at San DiegoTech Connect for a night of networking with fellow startups, entrepreneurs, and professionals in the tech industry!"
-  },
-  {
-   "id": "eventbrite:2006640511788",
-   "source": "eventbrite",
-   "title": "San Diego Tech Startups Networking & Elevator Pitches Event",
-   "start": "2027-02-09T03:00:00.000Z",
-   "end": "2027-02-09T06:00:00.000Z",
-   "url": "https://www.eventbrite.com/e/san-diego-tech-startups-networking-elevator-pitches-event-tickets-2006640511788",
-   "venue": "Sycamore Den, 3391 Adams Avenue",
-   "city": "San Diego",
-   "online": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198910648%2F2977316171831%2F1%2Foriginal.20261130-133557?auto=format%2Ccompress&q=75&sharp=10&s=4ff3f455c97ee02c96ddc9556fb22dae",
-   "description": "Connect with Tech Founders, Entrepreneurs, Investors & Innovators — Network, Pitch & Discover New Opportunities!"
   },
   {
    "id": "eventbrite:2007250198377",
